@@ -1,0 +1,20 @@
+services:
+  intent:
+    build: .
+    image: clickpost-intent:latest
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # Passed through when set on the host, so `OPENROUTER_API_KEY=... docker compose up`
+      # works without an .env file.
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-openai/gpt-4o-mini}
+      OPENROUTER_BASE_URL: ${OPENROUTER_BASE_URL:-https://openrouter.ai/api/v1}
+    volumes:
+      # The database and the deliverables land on the host, so a rerun reuses the
+      # HTTP cache and the outputs are readable without entering the container.
+      - ./data:/app/data
+      - ./output:/app/output
+      - ./config:/app/config:ro
+    command: ["run", "--top", "5"]

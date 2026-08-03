@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-08-03T10:07:13.702456+00:00",
+  "sequences": [
+    {
+      "account": "True Classic",
+      "persona": "Head of Customer Experience",
+      "anchor_signal": "competitor_returns_platform",
+      "anchor_evidence": "Storefront markup references 'happyreturns'.",
+      "anchor_url": "https://trueclassic.com/",
+      "linkedin_message": "Hi, I saw that True Classic runs Happy Returns for returns. The teams we speak to usually hit the same wall there on exchanges and international returns. ClickPost runs carrier tracking, delivery exceptions and automated exchanges for D2C brands at your stage. Worth a short conversation about what your returns cycle looks like today?",
+      "email_subject": "returns and tracking at true classic",
+      "email_body": "Hi,\n\nI saw that True Classic runs Happy Returns for returns. The teams we speak to usually hit the same wall there on exchanges and international returns.\n\nI also noticed this: Open role: Associate Director, Customer Experience (Calabasas).\n\nClickPost gives post purchase teams one place for carrier tracking, delivery exception handling and automated exchanges, so refunds close faster and where is my order tickets drop.\n\nWould 20 minutes next week be useful? I can walk through what this looks like for a brand shipping like True Classic.\n\nThanks",
+      "generator": "template"
+    },
+    {
+      "account": "Rothys",
+      "persona": "Head of Customer Experience",
+      "anchor_signal": "competitor_returns_platform",
+      "anchor_evidence": "Storefront markup references 'loop-returns'.",
+      "anchor_url": "https://rothys.com/",
+      "linkedin_message": "Hi, I saw that Rothys runs Loop Returns for returns. The teams we speak to usually hit the same wall there on exchanges and international returns. ClickPost runs carrier tracking, delivery exceptions and automated exchanges for D2C brands at your stage. Worth a short conversation about what your returns cycle looks like today?",
+      "email_subject": "returns and tracking at rothys",
+      "email_body": "Hi,\n\nI saw that Rothys runs Loop Returns for returns. The teams we speak to usually hit the same wall there on exchanges and international returns.\n\nI also noticed this: Runs Happy Returns for returns.\n\nClickPost gives post purchase teams one place for carrier tracking, delivery exception handling and automated exchanges, so refunds close faster and where is my order tickets drop.\n\nWould 20 minutes next week be useful? I can walk through what this looks like for a brand shipping like Rothys.\n\nThanks",
+      "generator": "template"
+    },
+    {
+      "account": "Jones Road Beauty",
+      "persona": "Head of Customer Experience",
+      "anchor_signal": "competitor_returns_platform",
+      "anchor_evidence": "Storefront markup references 'loop-returns'.",
+      "anchor_url": "https://jonesroadbeauty.com/",
+      "linkedin_message": "Hi, I saw that Jones Road Beauty runs Loop Returns for returns. The teams we speak to usually hit the same wall there on exchanges and international returns. ClickPost runs carrier tracking, delivery exceptions and automated exchanges for D2C brands at your stage. Worth a short conversation about what your returns cycle looks like today?",
+      "email_subject": "returns and tracking at jones road beauty",
+      "email_body": "Hi,\n\nI saw that Jones Road Beauty runs Loop Returns for returns. The teams we speak to usually hit the same wall there on exchanges and international returns.\n\nI also noticed this: Runs Wonderment for tracking or delivery protection.\n\nClickPost gives post purchase teams one place for carrier tracking, delivery exception handling and automated exchanges, so refunds close faster and where is my order tickets drop.\n\nWould 20 minutes next week be useful? I can walk through what this looks like for a brand shipping like Jones Road Beauty.\n\nThanks",
+      "generator": "template"
+    },
+    {
+      "account": "Ridge Wallet",
+      "persona": "Head of Customer Experience",
+      "anchor_signal": "competitor_returns_platform",
+      "anchor_evidence": "Storefront markup references 'returnscenter'.",
+      "anchor_url": "https://ridge.com/pages/returns-exchanges",
+      "linkedin_message": "Hi, I saw that Ridge Wallet runs AfterShip Returns for returns. The teams we speak to usually hit the same wall there on exchanges and international returns. ClickPost runs carrier tracking, delivery exceptions and automated exchanges for D2C brands at your stage. Worth a short conversation about what your returns cycle looks like today?",
+      "email_subject": "returns and tracking at ridge wallet",
+      "email_body": "Hi,\n\nI saw that Ridge Wallet runs AfterShip Returns for returns. The teams we speak to usually hit the same wall there on exchanges and international returns.\n\nI also noticed this: Runs Wonderment for tracking or delivery protection.\n\nClickPost gives post purchase teams one place for carrier tracking, delivery exception handling and automated exchanges, so refunds close faster and where is my order tickets drop.\n\nWould 20 minutes next week be useful? I can walk through what this looks like for a brand shipping like Ridge Wallet.\n\nThanks",
+      "generator": "template"
+    },
+    {
+      "account": "Tushy",
+      "persona": "Head of Customer Experience",
+      "anchor_signal": "competitor_returns_platform",
+      "anchor_evidence": "Storefront markup references 'loopreturns'.",
+      "anchor_url": "https://hellotushy.com/",
+      "linkedin_message": "Hi, I saw that Tushy runs Loop Returns for returns. The teams we speak to usually hit the same wall there on exchanges and international returns. ClickPost runs carrier tracking, delivery exceptions and automated exchanges for D2C brands at your stage. Worth a short conversation about what your returns cycle looks like today?",
+      "email_subject": "returns and tracking at tushy",
+      "email_body": "Hi,\n\nI saw that Tushy runs Loop Returns for returns. The teams we speak to usually hit the same wall there on exchanges and international returns.\n\nI also noticed this: Returns policy states 'store credit only'.\n\nClickPost gives post purchase teams one place for carrier tracking, delivery exception handling and automated exchanges, so refunds close faster and where is my order tickets drop.\n\nWould 20 minutes next week be useful? I can walk through what this looks like for a brand shipping like Tushy.\n\nThanks",
+      "generator": "template"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+# Working set of 25 D2C brands for the ClickPost intent prototype.
+#
+# Fields
+#   domain           primary storefront used for tech stack and policy capture
+#   vertical         drives returns propensity in config/taxonomy.yaml
+#   ownership        drives the ICP fit multiplier in config/taxonomy.yaml
+#   ownership_note   analyst input, see MEMO.md for why this is not auto sourced
+#   verified         false means the ownership call needs a human check
+#   ats              optional job board hint, skips discovery when present
+#   aliases          extra search strings for news and forum capture
+
+accounts:
+  - name: Chubbies
+    domain: chubbiesshorts.com
+    vertical: apparel
+    ownership: public_parent
+    ownership_note: reported to sit under Solo Brands, a listed operator
+    verified: false
+    aliases: [Chubbies Shorts]
+
+  - name: Rothys
+    domain: rothys.com
+    vertical: footwear
+    ownership: public_parent
+    ownership_note: majority stake reported to sit with Alpargatas
+    verified: false
+    ats: {provider: ashby, token: Rothys}
+    aliases: ["Rothy's"]
+
+  - name: Brooklinen
+    domain: brooklinen.com
+    vertical: home
+    ownership: independent
+    ownership_note: venture backed, ownership not verified in this run
+    verified: false
+    ats: {provider: greenhouse, token: brooklinen}
+
+  - name: Solo Stove
+    domain: solostove.com
+    vertical: home
+    ownership: public_parent
+    ownership_note: brand of Solo Brands, a listed operator
+    verified: false
+    aliases: [Solo Brands]
+
+  - name: Vuori
+    domain: vuoriclothing.com
+    vertical: apparel
+    ownership: independent
+    ownership_note: privately held, large growth rounds reported
+    verified: false
+    ats: {provider: greenhouse, token: vuori}
+
+  - name: Outdoor Voices
+    domain: outdoorvoices.com
+    vertical: apparel
+    ownership: pe_backed
+    ownership_note: reported to have been taken over by a brand holding group
+    verified: false
+
+  - name: Blueland
+    domain: blueland.com
+    vertical: home
+    ownership: independent
+    verified: false
+    ats: {provider: lever, token: blueland}
+
+  - name: True Classic
+    domain: trueclassic.com
+    vertical: apparel
+    ownership: independent
+    verified: false
+    ats: {provider: ashby, token: true-classic-tees}
+    aliases: [True Classic Tees]
+
+  - name: Feastables
+    domain: feastables.com
+    vertical: food_beverage
+    ownership: independent
+    ownership_note: creator owned, heavily retail distributed
+    verified: false
+    ats: {provider: greenhouse, token: feastables}
+    aliases: [MrBeast Feastables]
+
+  - name: Kosas
+    domain: kosas.com
+    vertical: beauty
+    ownership: independent
+    verified: false
+
+  - name: Olipop
+    domain: drinkolipop.com
+    vertical: food_beverage
+    ownership: independent
+    verified: false
+    ats: {provider: greenhouse, token: olipop}
+    aliases: [OLIPOP]
+
+  - name: Magic Spoon
+    domain: magicspoon.com
+    vertical: food_beverage
+    ownership: independent
+    verified: false
+
+  - name: Liquid Death
+    domain: liquiddeath.com
+    vertical: food_beverage
+    ownership: independent
+    verified: false
+    ats: {provider: greenhouse, token: liquiddeath}
+
+  - name: Poppi
+    domain: drinkpoppi.com
+    vertical: food_beverage
+    ownership: independent
+    ownership_note: acquisition by a large beverage group was reported, needs a check
+    verified: false
+    aliases: [Poppi soda]
+
+  - name: Graza
+    domain: graza.co
+    vertical: food_beverage
+    ownership: independent
+    verified: false
+    aliases: [Graza olive oil]
+
+  - name: Ridge Wallet
+    domain: ridge.com
+    vertical: accessories
+    ownership: independent
+    verified: false
+    ats: {provider: greenhouse, token: theridge}
+    aliases: [The Ridge, Ridge Wallet]
+
+  - name: Manscaped
+    domain: manscaped.com
+    vertical: personal_care
+    ownership: independent
+    verified: false
+    ats: {provider: greenhouse, token: manscaped}
+
+  - name: Native Deodorant
+    domain: nativecos.com
+    vertical: personal_care
+    ownership: cpg_parent
+    ownership_note: acquired by a large consumer goods group, vendor choices likely centralised
+    verified: false
+    aliases: [Native Deodorant, Native Cos]
+
+  - name: Beardbrand
+    domain: beardbrand.com
+    vertical: personal_care
+    ownership: independent
+    ownership_note: founder led, likely at the small end of the GMV band
+    verified: false
+
+  - name: Caraway
+    domain: carawayhome.com
+    vertical: home
+    ownership: independent
+    verified: false
+    aliases: [Caraway Home]
+
+  - name: Our Place
+    domain: fromourplace.com
+    vertical: home
+    ownership: independent
+    verified: false
+    aliases: [Our Place Always Pan]
+
+  - name: Jones Road Beauty
+    domain: jonesroadbeauty.com
+    vertical: beauty
+    ownership: independent
+    verified: false
+    aliases: [Jones Road]
+
+  - name: Tushy
+    domain: hellotushy.com
+    vertical: home
+    ownership: independent
+    verified: false
+    aliases: [Hello Tushy, TUSHY bidet]
+
+  - name: Momofuku Goods
+    domain: momofukugoods.com
+    vertical: food_beverage
+    ownership: independent
+    verified: false
+    aliases: [Momofuku Goods, Momofuku chili crunch]
+
+  - name: Parade Underwear
+    domain: yourparade.com
+    vertical: apparel
+    ownership: pe_backed
+    ownership_note: reported acquisition by an apparel manufacturing group
+    verified: false
+    aliases: [Parade underwear]

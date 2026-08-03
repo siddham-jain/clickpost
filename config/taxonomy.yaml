@@ -1,0 +1,383 @@
+# Signal taxonomy for ClickPost buying intent.
+#
+# Every number in this file is a product decision, not a model artefact. A sales
+# leader can move a weight, rerun the pipeline and see exactly what changed.
+# The reasoning behind each category is written out in MEMO.md.
+
+version: 1
+
+# Category caps sum to 100 so the raw intent score is already on a 0 to 100 scale.
+# A cap stops any single category from carrying an account on its own.
+categories:
+  stack:
+    cap: 30
+    label: Post purchase technology stack
+  hiring:
+    cap: 22
+    label: Hiring signals
+  growth:
+    cap: 16
+    label: Growth and expansion triggers
+  leadership:
+    cap: 14
+    label: Leadership change triggers
+  voice:
+    cap: 10
+    label: Public customer complaints
+  policy:
+    cap: 8
+    label: Returns policy posture
+
+# half_life_days controls recency decay. A signal contributes
+# weight * 0.5 ** (age_days / half_life_days). Null means the signal describes a
+# current state rather than an event, so it does not decay.
+#
+# status is either collected or not_collected. Layer 1 of this project is what
+# buying intent looks like, layer 2 is what could actually be captured from free
+# and permitted sources. Where those two disagree the signal stays in the
+# taxonomy with status not_collected and a note saying what it would take.
+signals:
+  competitor_returns_platform:
+    category: stack
+    weight: 18
+    half_life_days: null
+    why: >
+      The account already pays for a returns platform, so budget, an internal
+      owner and a renewal date all exist. This is the cleanest displacement wedge
+      ClickPost has and it is the strongest single signal in the taxonomy.
+
+  tracking_vendor:
+    category: stack
+    weight: 10
+    half_life_days: null
+    why: >
+      Order tracking and delivery exception handling is ClickPost core surface
+      area. A brand paying for tracking has already accepted that carrier data
+      needs a layer on top of it.
+
+  stack_sprawl:
+    category: stack
+    weight: 8
+    half_life_days: null
+    why: >
+      Two or more overlapping post purchase vendors means duplicate spend and a
+      fragmented customer experience. Consolidation is an easy business case for
+      a CX head to take to finance.
+
+  no_returns_platform:
+    category: stack
+    weight: 6
+    half_life_days: null
+    why: >
+      In a high return rate vertical, no detected returns platform usually means
+      returns run on email and manual store credit. Greenfield, longer sales
+      cycle, but a very concrete pain to open with.
+
+  helpdesk_platform:
+    category: stack
+    weight: 3
+    half_life_days: null
+    why: >
+      A dedicated helpdesk means CX volume is already big enough to tool for, and
+      it names the team that owns the ticket deflection metric.
+
+  role_returns_reverse_logistics:
+    category: hiring
+    weight: 12
+    half_life_days: 90
+    why: >
+      A brand writing a job description for returns or reverse logistics has
+      already admitted internally that the current process does not scale. This
+      is the highest confidence hiring signal.
+
+  role_cx_leadership:
+    category: hiring
+    weight: 9
+    half_life_days: 90
+    why: >
+      An open CX leadership role means the buyer seat is either empty or being
+      upgraded. Either way a vendor review usually follows the hire.
+
+  role_supply_chain_ops:
+    category: hiring
+    weight: 6
+    half_life_days: 90
+    why: >
+      Logistics and fulfillment hiring tracks shipment volume growth, which is
+      the denominator for every post purchase problem.
+
+  role_ecommerce_engineering:
+    category: hiring
+    weight: 5
+    half_life_days: 90
+    why: >
+      Integration capacity is the usual blocker on a post purchase deal. A brand
+      hiring ecommerce engineers can absorb an implementation.
+
+  ops_hiring_volume:
+    category: hiring
+    weight: 4
+    half_life_days: 90
+    why: >
+      Several open operations roles at once is a proxy for a team that is behind
+      on volume rather than optimising at the margin.
+
+  funding_round:
+    category: growth
+    weight: 7
+    half_life_days: 180
+    why: >
+      Money on its own is a weak signal, so it is deliberately not the headline
+      here. It matters because it unblocks budget for work the team already
+      wanted to do.
+
+  international_expansion:
+    category: growth
+    weight: 8
+    half_life_days: 180
+    why: >
+      Cross border shipping breaks single carrier tracking and makes returns
+      economics much harder. This is where multi carrier orchestration stops
+      being a nice to have.
+
+  fulfillment_change:
+    category: growth
+    weight: 8
+    half_life_days: 180
+    why: >
+      A warehouse move, a new distribution centre or a 3PL switch forces every
+      integration to be touched, which is the rare moment a post purchase stack
+      is genuinely up for review.
+
+  new_category_launch:
+    category: growth
+    weight: 5
+    half_life_days: 180
+    why: >
+      New categories add SKU complexity, sizing risk and therefore return rate.
+
+  retail_expansion:
+    category: growth
+    weight: 3
+    half_life_days: 180
+    why: >
+      Deliberately weighted low. Retail growth can pull attention away from the
+      D2C channel that ClickPost sells into, so it is context rather than intent.
+
+  cross_border_selling:
+    category: growth
+    weight: 7
+    half_life_days: null
+    why: >
+      The storefront itself says whether the brand ships outside the United
+      States. Multi country selling is the state that international expansion
+      news only hints at, and it is where single carrier tracking and return
+      economics start to break.
+
+  new_cx_or_ops_leader:
+    category: leadership
+    weight: 12
+    half_life_days: 180
+    why: >
+      A new CX or operations leader has roughly one quarter to justify their
+      hire, and reviewing the inherited vendor stack is the standard first move.
+
+  new_tech_leader:
+    category: leadership
+    weight: 8
+    half_life_days: 180
+    why: >
+      A new CTO or head of engineering reopens build versus buy on anything that
+      currently runs on internal scripts.
+
+  founder_post_purchase_commentary:
+    category: leadership
+    weight: 6
+    half_life_days: 180
+    why: >
+      A founder talking publicly about shipping or returns is the clearest
+      possible statement that the problem has reached the top of the company.
+
+  forum_returns_complaints:
+    category: voice
+    weight: 6
+    half_life_days: 120
+    status: not_collected
+    blocked_by: >
+      Reddit robots.txt disallows all automated access, and Trustpilot returns
+      403 to non browser clients. Both were tested and neither was worked
+      around. The permitted routes are the official Reddit Data API with
+      registered credentials and the Trustpilot Business API.
+    why: >
+      Public complaints about returns and refunds are evidence the pain is
+      already reaching customers, which makes the outreach concrete instead of
+      hypothetical.
+
+  forum_shipping_complaints:
+    category: voice
+    weight: 5
+    half_life_days: 120
+    status: not_collected
+    blocked_by: >
+      Same blocked sources as forum_returns_complaints.
+    why: >
+      Where is my order volume is the single largest driver of CX ticket load
+      for a growing D2C brand.
+
+  press_delivery_issue:
+    category: voice
+    weight: 6
+    half_life_days: 120
+    why: >
+      Coverage of a delivery or fulfillment problem raises the internal priority
+      of the problem far faster than a support queue does.
+
+  policy_friction:
+    category: policy
+    weight: 6
+    half_life_days: null
+    why: >
+      Restocking fees, paid return labels and short windows are a brand trading
+      customer experience for returns cost. That tradeoff is exactly what an
+      automated exchange and instant refund flow is sold against.
+
+  policy_generous_returns:
+    category: policy
+    weight: 4
+    half_life_days: null
+    why: >
+      Free and long window returns mean the brand absorbs the cost of every
+      return, so cost per return is already a line item someone defends.
+
+# ICP fit. Kept separate from intent on purpose. Intent answers is something
+# happening now, fit answers should we care when it does.
+fit:
+  vertical_returns_propensity:
+    apparel: 1.0
+    footwear: 1.0
+    accessories: 0.85
+    home: 0.8
+    beauty: 0.65
+    personal_care: 0.55
+    food_beverage: 0.25
+  ownership_factor:
+    independent: 1.0
+    pe_backed: 0.9
+    public_parent: 0.6
+    cpg_parent: 0.45
+  # priority = intent * (floor + (1 - floor) * fit)
+  # The floor keeps a genuinely hot low fit account visible instead of hiding it.
+  priority_floor: 0.4
+
+# Tier thresholds are calibrated against the observed distribution of this
+# working set, not set to round numbers. An account can only approach 100 by
+# scoring in every category at once, which no real account does, so the score is
+# a ranking instrument rather than a percentage. On this set of 25 brands these
+# cut points put roughly the top fifth in A and the next third in B.
+# Recalibrate when the account list grows.
+tiers:
+  A: 28
+  B: 15
+
+# Vendor fingerprints. class drives which signal fires.
+vendors:
+  returns:
+    Loop Returns: ["loopreturns", "loop-returns", "loop_returns", "returns.loop"]
+    Redo: ["getredo", "redoapp", "cdn.getredo"]
+    AfterShip Returns: ["aftership-returns", "returnscenter"]
+    Narvar: ["narvar"]
+    Happy Returns: ["happyreturns"]
+    ReturnGO: ["returngo"]
+    Returnly: ["returnly"]
+    Corso: ["corsosystems", "corso-order-protection"]
+    Loop Subscriptions: ["loopwork"]
+    ParcelPanel Returns: ["parcelpanel-returns"]
+  tracking:
+    AfterShip: ["aftership"]
+    Route: ["routeapp", "route.com/protection", "rt-widget"]
+    Wonderment: ["wonderment"]
+    Malomo: ["gomalomo", "malomo"]
+    Tracktor: ["tracktor"]
+    ParcelPanel: ["parcelpanel"]
+    Shop Promise: ["shop-promise"]
+  helpdesk:
+    Gorgias: ["gorgias"]
+    Zendesk: ["zendesk", "zdassets"]
+    Kustomer: ["kustomer"]
+    Richpanel: ["richpanel"]
+    Front: ["frontapp"]
+  platform:
+    Shopify: ["cdn.shopify.com", "shopifycdn", "myshopify.com"]
+    BigCommerce: ["bigcommerce"]
+    Salesforce Commerce: ["demandware"]
+
+# Job title routing. Matched against a lowercased title, first hit wins.
+job_titles:
+  role_returns_reverse_logistics:
+    ["return", "reverse logistics", "post purchase", "post-purchase"]
+  role_cx_leadership:
+    ["head of customer experience", "director of customer experience",
+     "vp customer experience", "vp of customer experience",
+     "head of customer service", "director of customer service",
+     "director, customer experience", "customer experience manager",
+     "head of cx", "cx lead", "customer support manager",
+     "director of customer support", "customer care manager"]
+  role_supply_chain_ops:
+    ["supply chain", "logistics", "fulfillment", "fulfilment", "warehouse",
+     "distribution", "inventory", "operations manager", "3pl", "transportation"]
+  role_ecommerce_engineering:
+    ["ecommerce engineer", "e-commerce engineer", "shopify", "integration",
+     "software engineer", "backend engineer", "full stack", "platform engineer",
+     "ecommerce manager", "e-commerce manager", "web developer"]
+
+# News and forum routing. Matched against a lowercased headline.
+news_rules:
+  funding_round:
+    ["raises", "raised", "funding", "series a", "series b", "series c",
+     "investment round", "valuation", "led the round", "capital raise"]
+  international_expansion:
+    ["international", "expands to", "expansion into", "launches in canada",
+     "launches in uk", "europe", "australia", "global launch", "cross border"]
+  fulfillment_change:
+    ["distribution center", "distribution centre", "fulfillment center",
+     "fulfilment centre", "warehouse", "3pl", "logistics partner",
+     "supply chain overhaul", "new facility"]
+  new_category_launch:
+    ["launches new", "new line", "enters the", "debuts", "new category",
+     "product line", "unveils"]
+  retail_expansion:
+    ["target", "walmart", "costco", "kroger", "whole foods", "retail rollout",
+     "hits shelves", "now available at", "doors"]
+  new_cx_or_ops_leader:
+    ["chief customer officer", "chief operating officer", "head of customer",
+     "vp of operations", "chief supply chain", "names coo",
+     "appoints coo", "customer experience officer"]
+  new_tech_leader:
+    ["chief technology officer", "cto", "chief digital officer",
+     "head of engineering", "chief information officer"]
+  press_delivery_issue:
+    ["delivery delay", "shipping delay", "delayed orders", "refund",
+     "recall", "lost package", "backlog", "class action", "shipping issues"]
+  founder_post_purchase_commentary:
+    ["founder on returns", "founder says shipping", "returns problem",
+     "returns cost", "shipping costs"]
+
+# Storefront markers that show the brand sells outside the United States.
+cross_border_markers:
+  ["action=\"/localization\"", "name=\"country_code\"", "data-country-code",
+   "/en-ca", "/en-gb", "/en-au", "/en-eu", "/en-nz", "ships worldwide",
+   "international shipping"]
+
+# Returns policy phrase detection, run against the visible text of the policy page.
+policy_rules:
+  policy_friction:
+    ["restocking fee", "return shipping fee", "return shipping cost",
+     "customer is responsible for return shipping",
+     "you are responsible for return shipping", "cost of return shipping",
+     "return label fee", "final sale", "no returns", "store credit only",
+     "exchange only", "14 days", "15 days", "shipping is non-refundable",
+     "non-refundable", "deducted from your refund"]
+  policy_generous_returns:
+    ["free returns", "free return shipping", "prepaid return label",
+     "prepaid shipping label", "100 day", "365 day", "60 days", "90 days",
+     "hassle free returns", "no questions asked", "instant exchange"]

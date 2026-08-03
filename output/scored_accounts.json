@@ -1,0 +1,2484 @@
+{
+  "generated_at": "2026-08-03T10:05:39.782106+00:00",
+  "accounts": [
+    {
+      "account": "True Classic",
+      "intent_score": 51.9,
+      "fit_score": 100.0,
+      "priority_score": 51.9,
+      "tier": "A",
+      "signal_count": 8,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 31.63,
+          "capped": 30.0,
+          "cap": 30.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 8.66,
+          "capped": 8.66,
+          "cap": 22.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 9.0,
+          "capped": 8.0,
+          "cap": 8.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 5.25,
+          "capped": 5.25,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs Happy Returns for returns",
+          "url": "https://trueclassic.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "role_cx_leadership",
+          "category": "hiring",
+          "weight": 9.0,
+          "recency_multiplier": 0.962,
+          "confidence": 1.0,
+          "points": 8.66,
+          "summary": "Open role: Associate Director, Customer Experience (Calabasas)",
+          "url": "https://jobs.ashbyhq.com/true-classic-tees/310b23a3-01f6-4bce-8e8f-240761bd88f2",
+          "observed_at": "2026-07-29"
+        },
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 6.48,
+          "summary": "Runs Redo for returns",
+          "url": "https://trueclassic.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "stack_sprawl",
+          "category": "stack",
+          "weight": 8.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.8,
+          "points": 6.4,
+          "summary": "2 separate post purchase vendors in the stack: Happy Returns, Redo",
+          "url": "https://trueclassic.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_friction",
+          "category": "policy",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 5.4,
+          "summary": "Returns policy states 'restocking fee'",
+          "url": "https://trueclassic.com/en-in/pages/help-center",
+          "observed_at": null
+        },
+        {
+          "signal_type": "cross_border_selling",
+          "category": "growth",
+          "weight": 7.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.75,
+          "points": 5.25,
+          "summary": "Storefront is set up to sell outside the United States",
+          "url": "https://trueclassic.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_generous_returns",
+          "category": "policy",
+          "weight": 4.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 3.6,
+          "summary": "Returns policy offers 'free returns'",
+          "url": "https://trueclassic.com/en-in/pages/help-center",
+          "observed_at": null
+        },
+        {
+          "signal_type": "helpdesk_platform",
+          "category": "stack",
+          "weight": 3.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 2.55,
+          "summary": "Runs Kustomer as the customer service desk",
+          "url": "https://trueclassic.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs Happy Returns for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "Open role: Associate Director, Customer Experience (Calabasas) [role_cx_leadership, 8.7 pts]. An open CX leadership role means the buyer seat is either empty or being upgraded. Either way a vendor review usually follows the hire.",
+        "Runs Redo for returns [competitor_returns_platform, 6.5 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "ICP fit: apparel returns propensity 1.00 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source."
+      ]
+    },
+    {
+      "account": "Rothys",
+      "intent_score": 44.8,
+      "fit_score": 60.0,
+      "priority_score": 34.1,
+      "tier": "A",
+      "signal_count": 6,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 29.08,
+          "capped": 29.08,
+          "cap": 30.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 5.4,
+          "capped": 5.4,
+          "cap": 8.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 5.25,
+          "capped": 5.25,
+          "cap": 16.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 5.1,
+          "capped": 5.1,
+          "cap": 22.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs Loop Returns for returns",
+          "url": "https://rothys.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 6.48,
+          "summary": "Runs Happy Returns for returns",
+          "url": "https://rothys.com/pages/returns",
+          "observed_at": null
+        },
+        {
+          "signal_type": "stack_sprawl",
+          "category": "stack",
+          "weight": 8.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.8,
+          "points": 6.4,
+          "summary": "2 separate post purchase vendors in the stack: Happy Returns, Loop Returns",
+          "url": "https://rothys.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_friction",
+          "category": "policy",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 5.4,
+          "summary": "Returns policy states 'final sale'",
+          "url": "https://rothys.com/pages/returns",
+          "observed_at": null
+        },
+        {
+          "signal_type": "cross_border_selling",
+          "category": "growth",
+          "weight": 7.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.75,
+          "points": 5.25,
+          "summary": "Storefront is set up to sell outside the United States",
+          "url": "https://rothys.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "role_supply_chain_ops",
+          "category": "hiring",
+          "weight": 6.0,
+          "recency_multiplier": 0.851,
+          "confidence": 1.0,
+          "points": 5.1,
+          "summary": "Open role: Inventory Strategy Planner (San Francisco, CA)",
+          "url": "https://jobs.ashbyhq.com/Rothys/18411f77-124a-4c92-94a0-c6831b5c0434",
+          "observed_at": "2026-07-13"
+        }
+      ],
+      "rationale": [
+        "Runs Loop Returns for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "Runs Happy Returns for returns [competitor_returns_platform, 6.5 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "2 separate post purchase vendors in the stack: Happy Returns, Loop Returns [stack_sprawl, 6.4 pts]. Two or more overlapping post purchase vendors means duplicate spend and a fragmented customer experience. Consolidation is an easy business case for a CX head to take to finance.",
+        "ICP fit: footwear returns propensity 1.00 times ownership factor 0.60. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: majority stake reported to sit with Alpargatas.",
+        "Parent company ownership usually means vendor decisions are centralised, so the named contact may not own the budget."
+      ]
+    },
+    {
+      "account": "Jones Road Beauty",
+      "intent_score": 40.6,
+      "fit_score": 65.0,
+      "priority_score": 32.1,
+      "tier": "A",
+      "signal_count": 6,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 33.65,
+          "capped": 30.0,
+          "cap": 30.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 5.4,
+          "capped": 5.4,
+          "cap": 8.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 5.25,
+          "capped": 5.25,
+          "cap": 16.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs Loop Returns for returns",
+          "url": "https://jonesroadbeauty.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "tracking_vendor",
+          "category": "stack",
+          "weight": 10.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 8.5,
+          "summary": "Runs Wonderment for tracking or delivery protection",
+          "url": "https://jonesroadbeauty.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "stack_sprawl",
+          "category": "stack",
+          "weight": 8.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.8,
+          "points": 6.4,
+          "summary": "2 separate post purchase vendors in the stack: Loop Returns, Wonderment",
+          "url": "https://jonesroadbeauty.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_friction",
+          "category": "policy",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 5.4,
+          "summary": "Returns policy states 'restocking fee'",
+          "url": "https://jonesroadbeauty.com/pages/returns-exchanges",
+          "observed_at": null
+        },
+        {
+          "signal_type": "cross_border_selling",
+          "category": "growth",
+          "weight": 7.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.75,
+          "points": 5.25,
+          "summary": "Storefront is set up to sell outside the United States",
+          "url": "https://jonesroadbeauty.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "helpdesk_platform",
+          "category": "stack",
+          "weight": 3.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 2.55,
+          "summary": "Runs Richpanel as the customer service desk",
+          "url": "https://jonesroadbeauty.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs Loop Returns for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "Runs Wonderment for tracking or delivery protection [tracking_vendor, 8.5 pts]. Order tracking and delivery exception handling is ClickPost core surface area. A brand paying for tracking has already accepted that carrier data needs a layer on top of it.",
+        "2 separate post purchase vendors in the stack: Loop Returns, Wonderment [stack_sprawl, 6.4 pts]. Two or more overlapping post purchase vendors means duplicate spend and a fragmented customer experience. Consolidation is an easy business case for a CX head to take to finance.",
+        "ICP fit: beauty returns propensity 0.65 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Ridge Wallet",
+      "intent_score": 32.7,
+      "fit_score": 85.0,
+      "priority_score": 29.7,
+      "tier": "A",
+      "signal_count": 5,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 33.65,
+          "capped": 30.0,
+          "cap": 30.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 2.67,
+          "capped": 2.67,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs AfterShip Returns for returns",
+          "url": "https://ridge.com/pages/returns-exchanges",
+          "observed_at": null
+        },
+        {
+          "signal_type": "tracking_vendor",
+          "category": "stack",
+          "weight": 10.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 8.5,
+          "summary": "Runs Wonderment for tracking or delivery protection",
+          "url": "https://ridge.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "stack_sprawl",
+          "category": "stack",
+          "weight": 8.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.8,
+          "points": 6.4,
+          "summary": "2 separate post purchase vendors in the stack: AfterShip Returns, Wonderment",
+          "url": "https://ridge.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "role_supply_chain_ops",
+          "category": "hiring",
+          "weight": 6.0,
+          "recency_multiplier": 0.445,
+          "confidence": 1.0,
+          "points": 2.67,
+          "summary": "Open role: Transportation Coordinator, New Hampshire (Milton, New Hampshire, United States)",
+          "url": "https://job-boards.greenhouse.io/theridge/jobs/4224492009",
+          "observed_at": "2026-04-20"
+        },
+        {
+          "signal_type": "helpdesk_platform",
+          "category": "stack",
+          "weight": 3.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 2.55,
+          "summary": "Runs Richpanel as the customer service desk",
+          "url": "https://ridge.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs AfterShip Returns for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "Runs Wonderment for tracking or delivery protection [tracking_vendor, 8.5 pts]. Order tracking and delivery exception handling is ClickPost core surface area. A brand paying for tracking has already accepted that carrier data needs a layer on top of it.",
+        "2 separate post purchase vendors in the stack: AfterShip Returns, Wonderment [stack_sprawl, 6.4 pts]. Two or more overlapping post purchase vendors means duplicate spend and a fragmented customer experience. Consolidation is an easy business case for a CX head to take to finance.",
+        "ICP fit: accessories returns propensity 0.85 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Tushy",
+      "intent_score": 32.0,
+      "fit_score": 80.0,
+      "priority_score": 28.2,
+      "tier": "A",
+      "signal_count": 5,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 18.75,
+          "capped": 18.75,
+          "cap": 30.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 9.0,
+          "capped": 8.0,
+          "cap": 8.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 5.25,
+          "capped": 5.25,
+          "cap": 16.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs Loop Returns for returns",
+          "url": "https://hellotushy.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_friction",
+          "category": "policy",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 5.4,
+          "summary": "Returns policy states 'store credit only'",
+          "url": "https://hellotushy.com/pages/frequently-asked-questions",
+          "observed_at": null
+        },
+        {
+          "signal_type": "cross_border_selling",
+          "category": "growth",
+          "weight": 7.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.75,
+          "points": 5.25,
+          "summary": "Storefront is set up to sell outside the United States",
+          "url": "https://hellotushy.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_generous_returns",
+          "category": "policy",
+          "weight": 4.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 3.6,
+          "summary": "Returns policy offers '365 day'",
+          "url": "https://hellotushy.com/pages/frequently-asked-questions",
+          "observed_at": null
+        },
+        {
+          "signal_type": "helpdesk_platform",
+          "category": "stack",
+          "weight": 3.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 2.55,
+          "summary": "Runs Gorgias as the customer service desk",
+          "url": "https://hellotushy.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs Loop Returns for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "Returns policy states 'store credit only' [policy_friction, 5.4 pts]. Restocking fees, paid return labels and short windows are a brand trading customer experience for returns cost. That tradeoff is exactly what an automated exchange and instant refund flow is sold against.",
+        "Storefront is set up to sell outside the United States [cross_border_selling, 5.2 pts]. The storefront itself says whether the brand ships outside the United States. Multi country selling is the state that international expansion news only hints at, and it is where single carrier tracking and return economics start to break.",
+        "ICP fit: home returns propensity 0.80 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Parade Underwear",
+      "intent_score": 25.4,
+      "fit_score": 90.0,
+      "priority_score": 23.8,
+      "tier": "B",
+      "signal_count": 5,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 12.1,
+          "capped": 12.1,
+          "cap": 30.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 9.0,
+          "capped": 8.0,
+          "cap": 8.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 5.25,
+          "capped": 5.25,
+          "cap": 16.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "tracking_vendor",
+          "category": "stack",
+          "weight": 10.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 8.5,
+          "summary": "Runs Route for tracking or delivery protection",
+          "url": "https://yourparade.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_friction",
+          "category": "policy",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 5.4,
+          "summary": "Returns policy states 'return shipping cost'",
+          "url": "https://yourparade.com/pages/returns-exchanges",
+          "observed_at": null
+        },
+        {
+          "signal_type": "cross_border_selling",
+          "category": "growth",
+          "weight": 7.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.75,
+          "points": 5.25,
+          "summary": "Storefront is set up to sell outside the United States",
+          "url": "https://yourparade.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_generous_returns",
+          "category": "policy",
+          "weight": 4.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 3.6,
+          "summary": "Returns policy offers 'prepaid return label'",
+          "url": "https://yourparade.com/pages/returns-exchanges",
+          "observed_at": null
+        },
+        {
+          "signal_type": "no_returns_platform",
+          "category": "stack",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.6,
+          "points": 3.6,
+          "summary": "No returns platform detected on a high return rate storefront",
+          "url": "https://yourparade.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs Route for tracking or delivery protection [tracking_vendor, 8.5 pts]. Order tracking and delivery exception handling is ClickPost core surface area. A brand paying for tracking has already accepted that carrier data needs a layer on top of it.",
+        "Returns policy states 'return shipping cost' [policy_friction, 5.4 pts]. Restocking fees, paid return labels and short windows are a brand trading customer experience for returns cost. That tradeoff is exactly what an automated exchange and instant refund flow is sold against.",
+        "Storefront is set up to sell outside the United States [cross_border_selling, 5.2 pts]. The storefront itself says whether the brand ships outside the United States. Multi country selling is the state that international expansion news only hints at, and it is where single carrier tracking and return economics start to break.",
+        "ICP fit: apparel returns propensity 1.00 times ownership factor 0.90. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: reported acquisition by an apparel manufacturing group.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete.",
+        "1 signals came from a single word brand name search and may include unrelated coverage. Verify before quoting them in outreach."
+      ]
+    },
+    {
+      "account": "Our Place",
+      "intent_score": 26.8,
+      "fit_score": 80.0,
+      "priority_score": 23.5,
+      "tier": "B",
+      "signal_count": 4,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 18.75,
+          "capped": 18.75,
+          "cap": 30.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 9.0,
+          "capped": 8.0,
+          "cap": 8.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs Loop Returns for returns",
+          "url": "https://fromourplace.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_friction",
+          "category": "policy",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 5.4,
+          "summary": "Returns policy states 'final sale'",
+          "url": "https://fromourplace.com/pages/returns",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_generous_returns",
+          "category": "policy",
+          "weight": 4.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 3.6,
+          "summary": "Returns policy offers 'free returns'",
+          "url": "https://fromourplace.com/pages/returns",
+          "observed_at": null
+        },
+        {
+          "signal_type": "helpdesk_platform",
+          "category": "stack",
+          "weight": 3.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 2.55,
+          "summary": "Runs Gorgias as the customer service desk",
+          "url": "https://fromourplace.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs Loop Returns for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "Returns policy states 'final sale' [policy_friction, 5.4 pts]. Restocking fees, paid return labels and short windows are a brand trading customer experience for returns cost. That tradeoff is exactly what an automated exchange and instant refund flow is sold against.",
+        "Returns policy offers 'free returns' [policy_generous_returns, 3.6 pts]. Free and long window returns mean the brand absorbs the cost of every return, so cost per return is already a line item someone defends.",
+        "ICP fit: home returns propensity 0.80 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Native Deodorant",
+      "intent_score": 41.0,
+      "fit_score": 24.8,
+      "priority_score": 22.5,
+      "tier": "B",
+      "signal_count": 7,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 31.1,
+          "capped": 30.0,
+          "cap": 30.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 5.91,
+          "capped": 5.91,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 5.14,
+          "capped": 5.14,
+          "cap": 14.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs Narvar for returns",
+          "url": "https://nativecos.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "tracking_vendor",
+          "category": "stack",
+          "weight": 10.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 8.5,
+          "summary": "Runs Route for tracking or delivery protection",
+          "url": "https://nativecos.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "stack_sprawl",
+          "category": "stack",
+          "weight": 8.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.8,
+          "points": 6.4,
+          "summary": "2 separate post purchase vendors in the stack: Narvar, Route",
+          "url": "https://nativecos.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "new_tech_leader",
+          "category": "leadership",
+          "weight": 8.0,
+          "recency_multiplier": 0.857,
+          "confidence": 0.75,
+          "points": 5.14,
+          "summary": "Native Launches Feature-Length Microsoap \"The Golden Pair Affair\"",
+          "url": "https://www.nativecos.com/blogs/press/native-launches-feature-length-microsoap-the-golden-pair-affair",
+          "observed_at": "2026-06-24"
+        },
+        {
+          "signal_type": "new_category_launch",
+          "category": "growth",
+          "weight": 5.0,
+          "recency_multiplier": 0.857,
+          "confidence": 0.75,
+          "points": 3.21,
+          "summary": "Native Launches Upgraded Mineral Sun Care, Designed for Lightweight Broad-Spectrum UVA/UVB Protection Exclusively Available at Target",
+          "url": "https://www.nativecos.com/blogs/press/native-launches-upgraded-mineral-sun-care-exclusively-available-at-target",
+          "observed_at": "2026-06-24"
+        },
+        {
+          "signal_type": "retail_expansion",
+          "category": "growth",
+          "weight": 3.0,
+          "recency_multiplier": 0.857,
+          "confidence": 0.75,
+          "points": 1.93,
+          "summary": "Native Launches Target-Exclusive Surf Club Body Care Collection Inspired by Coastal Escapes",
+          "url": "https://www.nativecos.com/blogs/press/native-launches-target-exclusive-surf-club-body-care-collection-inspired-by-coastal-escapes",
+          "observed_at": "2026-06-24"
+        },
+        {
+          "signal_type": "retail_expansion",
+          "category": "growth",
+          "weight": 3.0,
+          "recency_multiplier": 0.857,
+          "confidence": 0.75,
+          "points": 0.77,
+          "summary": "Native Launches Upgraded Mineral Sun Care, Designed for Lightweight Broad-Spectrum UVA/UVB Protection Exclusively Available at Target",
+          "url": "https://www.nativecos.com/blogs/press/native-launches-upgraded-mineral-sun-care-exclusively-available-at-target",
+          "observed_at": "2026-06-24"
+        }
+      ],
+      "rationale": [
+        "Runs Narvar for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "Runs Route for tracking or delivery protection [tracking_vendor, 8.5 pts]. Order tracking and delivery exception handling is ClickPost core surface area. A brand paying for tracking has already accepted that carrier data needs a layer on top of it.",
+        "2 separate post purchase vendors in the stack: Narvar, Route [stack_sprawl, 6.4 pts]. Two or more overlapping post purchase vendors means duplicate spend and a fragmented customer experience. Consolidation is an easy business case for a CX head to take to finance.",
+        "ICP fit: personal_care returns propensity 0.55 times ownership factor 0.45. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: acquired by a large consumer goods group, vendor choices likely centralised.",
+        "Parent company ownership usually means vendor decisions are centralised, so the named contact may not own the budget.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Brooklinen",
+      "intent_score": 24.2,
+      "fit_score": 80.0,
+      "priority_score": 21.3,
+      "tier": "B",
+      "signal_count": 3,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 16.2,
+          "capped": 16.2,
+          "cap": 30.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 9.0,
+          "capped": 8.0,
+          "cap": 8.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs Loop Returns for returns",
+          "url": "https://brooklinen.com/pages/returns",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_friction",
+          "category": "policy",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 5.4,
+          "summary": "Returns policy states 'deducted from your refund'",
+          "url": "https://brooklinen.com/pages/returns",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_generous_returns",
+          "category": "policy",
+          "weight": 4.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 3.6,
+          "summary": "Returns policy offers '365 day'",
+          "url": "https://brooklinen.com/pages/returns",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs Loop Returns for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "Returns policy states 'deducted from your refund' [policy_friction, 5.4 pts]. Restocking fees, paid return labels and short windows are a brand trading customer experience for returns cost. That tradeoff is exactly what an automated exchange and instant refund flow is sold against.",
+        "Returns policy offers '365 day' [policy_generous_returns, 3.6 pts]. Free and long window returns mean the brand absorbs the cost of every return, so cost per return is already a line item someone defends.",
+        "ICP fit: home returns propensity 0.80 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: venture backed, ownership not verified in this run.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Solo Stove",
+      "intent_score": 29.4,
+      "fit_score": 48.0,
+      "priority_score": 20.3,
+      "tier": "B",
+      "signal_count": 4,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 16.2,
+          "capped": 16.2,
+          "cap": 30.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 9.0,
+          "capped": 8.0,
+          "cap": 8.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 5.25,
+          "capped": 5.25,
+          "cap": 16.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs Narvar for returns",
+          "url": "https://solostove.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_friction",
+          "category": "policy",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 5.4,
+          "summary": "Returns policy states 'restocking fee'",
+          "url": "https://solostove.com/us/en-us/s/shipping-and-returns",
+          "observed_at": null
+        },
+        {
+          "signal_type": "cross_border_selling",
+          "category": "growth",
+          "weight": 7.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.75,
+          "points": 5.25,
+          "summary": "Storefront is set up to sell outside the United States",
+          "url": "https://solostove.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_generous_returns",
+          "category": "policy",
+          "weight": 4.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 3.6,
+          "summary": "Returns policy offers '90 days'",
+          "url": "https://solostove.com/us/en-us/s/shipping-and-returns",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs Narvar for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "Returns policy states 'restocking fee' [policy_friction, 5.4 pts]. Restocking fees, paid return labels and short windows are a brand trading customer experience for returns cost. That tradeoff is exactly what an automated exchange and instant refund flow is sold against.",
+        "Storefront is set up to sell outside the United States [cross_border_selling, 5.2 pts]. The storefront itself says whether the brand ships outside the United States. Multi country selling is the state that international expansion news only hints at, and it is where single carrier tracking and return economics start to break.",
+        "ICP fit: home returns propensity 0.80 times ownership factor 0.60. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: brand of Solo Brands, a listed operator.",
+        "Parent company ownership usually means vendor decisions are centralised, so the named contact may not own the budget.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Vuori",
+      "intent_score": 18.8,
+      "fit_score": 100.0,
+      "priority_score": 18.8,
+      "tier": "B",
+      "signal_count": 2,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 18.75,
+          "capped": 18.75,
+          "cap": 30.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs Narvar for returns",
+          "url": "https://vuoriclothing.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "helpdesk_platform",
+          "category": "stack",
+          "weight": 3.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 2.55,
+          "summary": "Runs Kustomer as the customer service desk",
+          "url": "https://vuoriclothing.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs Narvar for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "Runs Kustomer as the customer service desk [helpdesk_platform, 2.5 pts]. A dedicated helpdesk means CX volume is already big enough to tool for, and it names the team that owns the ticket deflection metric.",
+        "ICP fit: apparel returns propensity 1.00 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: privately held, large growth rounds reported.",
+        "Thin evidence, only 2 signals captured. Treat the score as low confidence."
+      ]
+    },
+    {
+      "account": "Kosas",
+      "intent_score": 19.4,
+      "fit_score": 65.0,
+      "priority_score": 15.3,
+      "tier": "B",
+      "signal_count": 5,
+      "categories": [
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 9.0,
+          "capped": 8.0,
+          "cap": 8.0
+        },
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 6.15,
+          "capped": 6.15,
+          "cap": 30.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 5.25,
+          "capped": 5.25,
+          "cap": 16.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "policy_friction",
+          "category": "policy",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 5.4,
+          "summary": "Returns policy states 'final sale'",
+          "url": "https://kosas.com/policies/refund-policy",
+          "observed_at": null
+        },
+        {
+          "signal_type": "cross_border_selling",
+          "category": "growth",
+          "weight": 7.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.75,
+          "points": 5.25,
+          "summary": "Storefront is set up to sell outside the United States",
+          "url": "https://kosas.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_generous_returns",
+          "category": "policy",
+          "weight": 4.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 3.6,
+          "summary": "Returns policy offers 'free returns'",
+          "url": "https://kosas.com/policies/refund-policy",
+          "observed_at": null
+        },
+        {
+          "signal_type": "no_returns_platform",
+          "category": "stack",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.6,
+          "points": 3.6,
+          "summary": "No returns platform detected on a high return rate storefront",
+          "url": "https://kosas.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "helpdesk_platform",
+          "category": "stack",
+          "weight": 3.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 2.55,
+          "summary": "Runs Gorgias as the customer service desk",
+          "url": "https://kosas.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Returns policy states 'final sale' [policy_friction, 5.4 pts]. Restocking fees, paid return labels and short windows are a brand trading customer experience for returns cost. That tradeoff is exactly what an automated exchange and instant refund flow is sold against.",
+        "Storefront is set up to sell outside the United States [cross_border_selling, 5.2 pts]. The storefront itself says whether the brand ships outside the United States. Multi country selling is the state that international expansion news only hints at, and it is where single carrier tracking and return economics start to break.",
+        "Returns policy offers 'free returns' [policy_generous_returns, 3.6 pts]. Free and long window returns mean the brand absorbs the cost of every return, so cost per return is already a line item someone defends.",
+        "ICP fit: beauty returns propensity 0.65 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete.",
+        "1 signals came from a single word brand name search and may include unrelated coverage. Verify before quoting them in outreach."
+      ]
+    },
+    {
+      "account": "Olipop",
+      "intent_score": 24.0,
+      "fit_score": 25.0,
+      "priority_score": 13.2,
+      "tier": "C",
+      "signal_count": 3,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 18.75,
+          "capped": 18.75,
+          "cap": 30.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 5.22,
+          "capped": 5.22,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs Redo for returns",
+          "url": "https://drinkolipop.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "role_supply_chain_ops",
+          "category": "hiring",
+          "weight": 6.0,
+          "recency_multiplier": 0.871,
+          "confidence": 1.0,
+          "points": 5.22,
+          "summary": "Open role: Manager, Supply Chain Productivity & Solutions (Remote)",
+          "url": "https://job-boards.greenhouse.io/olipop/jobs/7806565003",
+          "observed_at": "2026-07-16"
+        },
+        {
+          "signal_type": "helpdesk_platform",
+          "category": "stack",
+          "weight": 3.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 2.55,
+          "summary": "Runs Gorgias as the customer service desk",
+          "url": "https://drinkolipop.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs Redo for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "Open role: Manager, Supply Chain Productivity & Solutions (Remote) [role_supply_chain_ops, 5.2 pts]. Logistics and fulfillment hiring tracks shipment volume growth, which is the denominator for every post purchase problem.",
+        "Runs Gorgias as the customer service desk [helpdesk_platform, 2.5 pts]. A dedicated helpdesk means CX volume is already big enough to tool for, and it names the team that owns the ticket deflection metric.",
+        "ICP fit: food_beverage returns propensity 0.25 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
+        "Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Chubbies",
+      "intent_score": 16.2,
+      "fit_score": 60.0,
+      "priority_score": 12.3,
+      "tier": "C",
+      "signal_count": 1,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 16.2,
+          "capped": 16.2,
+          "cap": 30.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs Loop Returns for returns",
+          "url": "https://chubbiesshorts.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs Loop Returns for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "ICP fit: apparel returns propensity 1.00 times ownership factor 0.60. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: reported to sit under Solo Brands, a listed operator.",
+        "Parent company ownership usually means vendor decisions are centralised, so the named contact may not own the budget.",
+        "Thin evidence, only 1 signals captured. Treat the score as low confidence."
+      ]
+    },
+    {
+      "account": "Beardbrand",
+      "intent_score": 16.3,
+      "fit_score": 55.0,
+      "priority_score": 11.9,
+      "tier": "C",
+      "signal_count": 3,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 11.05,
+          "capped": 11.05,
+          "cap": 30.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 5.25,
+          "capped": 5.25,
+          "cap": 16.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "tracking_vendor",
+          "category": "stack",
+          "weight": 10.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 8.5,
+          "summary": "Runs Route for tracking or delivery protection",
+          "url": "https://beardbrand.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "cross_border_selling",
+          "category": "growth",
+          "weight": 7.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.75,
+          "points": 5.25,
+          "summary": "Storefront is set up to sell outside the United States",
+          "url": "https://beardbrand.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "helpdesk_platform",
+          "category": "stack",
+          "weight": 3.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 2.55,
+          "summary": "Runs Richpanel as the customer service desk",
+          "url": "https://beardbrand.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs Route for tracking or delivery protection [tracking_vendor, 8.5 pts]. Order tracking and delivery exception handling is ClickPost core surface area. A brand paying for tracking has already accepted that carrier data needs a layer on top of it.",
+        "Storefront is set up to sell outside the United States [cross_border_selling, 5.2 pts]. The storefront itself says whether the brand ships outside the United States. Multi country selling is the state that international expansion news only hints at, and it is where single carrier tracking and return economics start to break.",
+        "Runs Richpanel as the customer service desk [helpdesk_platform, 2.5 pts]. A dedicated helpdesk means CX volume is already big enough to tool for, and it names the team that owns the ticket deflection metric.",
+        "ICP fit: personal_care returns propensity 0.55 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: founder led, likely at the small end of the GMV band.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Liquid Death",
+      "intent_score": 21.4,
+      "fit_score": 25.0,
+      "priority_score": 11.8,
+      "tier": "C",
+      "signal_count": 2,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 16.2,
+          "capped": 16.2,
+          "cap": 30.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 5.25,
+          "capped": 5.25,
+          "cap": 16.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs Redo for returns",
+          "url": "https://liquiddeath.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "cross_border_selling",
+          "category": "growth",
+          "weight": 7.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.75,
+          "points": 5.25,
+          "summary": "Storefront is set up to sell outside the United States",
+          "url": "https://liquiddeath.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs Redo for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "Storefront is set up to sell outside the United States [cross_border_selling, 5.2 pts]. The storefront itself says whether the brand ships outside the United States. Multi country selling is the state that international expansion news only hints at, and it is where single carrier tracking and return economics start to break.",
+        "ICP fit: food_beverage returns propensity 0.25 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
+        "Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.",
+        "Thin evidence, only 2 signals captured. Treat the score as low confidence.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Blueland",
+      "intent_score": 11.6,
+      "fit_score": 80.0,
+      "priority_score": 10.2,
+      "tier": "C",
+      "signal_count": 3,
+      "categories": [
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 9.0,
+          "capped": 8.0,
+          "cap": 8.0
+        },
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 3.6,
+          "capped": 3.6,
+          "cap": 30.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "policy_friction",
+          "category": "policy",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 5.4,
+          "summary": "Returns policy states 'final sale'",
+          "url": "https://blueland.com/pages/return-policy",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_generous_returns",
+          "category": "policy",
+          "weight": 4.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 3.6,
+          "summary": "Returns policy offers 'free returns'",
+          "url": "https://blueland.com/pages/return-policy",
+          "observed_at": null
+        },
+        {
+          "signal_type": "no_returns_platform",
+          "category": "stack",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.6,
+          "points": 3.6,
+          "summary": "No returns platform detected on a high return rate storefront",
+          "url": "https://blueland.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Returns policy states 'final sale' [policy_friction, 5.4 pts]. Restocking fees, paid return labels and short windows are a brand trading customer experience for returns cost. That tradeoff is exactly what an automated exchange and instant refund flow is sold against.",
+        "Returns policy offers 'free returns' [policy_generous_returns, 3.6 pts]. Free and long window returns mean the brand absorbs the cost of every return, so cost per return is already a line item someone defends.",
+        "No returns platform detected on a high return rate storefront [no_returns_platform, 3.6 pts]. In a high return rate vertical, no detected returns platform usually means returns run on email and manual store credit. Greenfield, longer sales cycle, but a very concrete pain to open with.",
+        "ICP fit: home returns propensity 0.80 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete.",
+        "1 signals came from a single word brand name search and may include unrelated coverage. Verify before quoting them in outreach."
+      ]
+    },
+    {
+      "account": "Magic Spoon",
+      "intent_score": 16.2,
+      "fit_score": 25.0,
+      "priority_score": 8.9,
+      "tier": "C",
+      "signal_count": 1,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 16.2,
+          "capped": 16.2,
+          "cap": 30.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "competitor_returns_platform",
+          "category": "stack",
+          "weight": 18.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 16.2,
+          "summary": "Runs Redo for returns",
+          "url": "https://magicspoon.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Runs Redo for returns [competitor_returns_platform, 16.2 pts]. The account already pays for a returns platform, so budget, an internal owner and a renewal date all exist. This is the cleanest displacement wedge ClickPost has and it is the strongest single signal in the taxonomy.",
+        "ICP fit: food_beverage returns propensity 0.25 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
+        "Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.",
+        "Thin evidence, only 1 signals captured. Treat the score as low confidence."
+      ]
+    },
+    {
+      "account": "Feastables",
+      "intent_score": 11.6,
+      "fit_score": 25.0,
+      "priority_score": 6.4,
+      "tier": "C",
+      "signal_count": 3,
+      "categories": [
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 9.07,
+          "capped": 9.07,
+          "cap": 22.0
+        },
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 2.55,
+          "capped": 2.55,
+          "cap": 30.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "role_supply_chain_ops",
+          "category": "hiring",
+          "weight": 6.0,
+          "recency_multiplier": 0.825,
+          "confidence": 1.0,
+          "points": 4.95,
+          "summary": "Open role: International Supply Chain & Logistics Operations Analyst (Chicago, IL)",
+          "url": "https://feastables.com/pages/careers?gh_jid=5178031007",
+          "observed_at": "2026-07-09"
+        },
+        {
+          "signal_type": "role_ecommerce_engineering",
+          "category": "hiring",
+          "weight": 5.0,
+          "recency_multiplier": 0.825,
+          "confidence": 1.0,
+          "points": 4.12,
+          "summary": "Open role: EDI Integration Specialist - Contract (Remote)",
+          "url": "https://feastables.com/pages/careers?gh_jid=5039618007",
+          "observed_at": "2026-07-09"
+        },
+        {
+          "signal_type": "helpdesk_platform",
+          "category": "stack",
+          "weight": 3.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 2.55,
+          "summary": "Runs Kustomer as the customer service desk",
+          "url": "https://feastables.com/",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Open role: International Supply Chain & Logistics Operations Analyst (Chicago, IL) [role_supply_chain_ops, 5.0 pts]. Logistics and fulfillment hiring tracks shipment volume growth, which is the denominator for every post purchase problem.",
+        "Open role: EDI Integration Specialist - Contract (Remote) [role_ecommerce_engineering, 4.1 pts]. Integration capacity is the usual blocker on a post purchase deal. A brand hiring ecommerce engineers can absorb an implementation.",
+        "Runs Kustomer as the customer service desk [helpdesk_platform, 2.5 pts]. A dedicated helpdesk means CX volume is already big enough to tool for, and it names the team that owns the ticket deflection metric.",
+        "ICP fit: food_beverage returns propensity 0.25 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: creator owned, heavily retail distributed.",
+        "Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Manscaped",
+      "intent_score": 8.0,
+      "fit_score": 55.0,
+      "priority_score": 5.8,
+      "tier": "C",
+      "signal_count": 2,
+      "categories": [
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 9.0,
+          "capped": 8.0,
+          "cap": 8.0
+        },
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 0,
+          "capped": 0,
+          "cap": 30.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "policy_friction",
+          "category": "policy",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 5.4,
+          "summary": "Returns policy states 'exchange only'",
+          "url": "https://manscaped.com/pages/product-offer-warranty-return",
+          "observed_at": null
+        },
+        {
+          "signal_type": "policy_generous_returns",
+          "category": "policy",
+          "weight": 4.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.9,
+          "points": 3.6,
+          "summary": "Returns policy offers 'prepaid shipping label'",
+          "url": "https://manscaped.com/pages/product-offer-warranty-return",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "Returns policy states 'exchange only' [policy_friction, 5.4 pts]. Restocking fees, paid return labels and short windows are a brand trading customer experience for returns cost. That tradeoff is exactly what an automated exchange and instant refund flow is sold against.",
+        "Returns policy offers 'prepaid shipping label' [policy_generous_returns, 3.6 pts]. Free and long window returns mean the brand absorbs the cost of every return, so cost per return is already a line item someone defends.",
+        "ICP fit: personal_care returns propensity 0.55 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
+        "Thin evidence, only 2 signals captured. Treat the score as low confidence.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Outdoor Voices",
+      "intent_score": 6.2,
+      "fit_score": 90.0,
+      "priority_score": 5.8,
+      "tier": "C",
+      "signal_count": 2,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 6.15,
+          "capped": 6.15,
+          "cap": 30.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [
+        {
+          "signal_type": "no_returns_platform",
+          "category": "stack",
+          "weight": 6.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.6,
+          "points": 3.6,
+          "summary": "No returns platform detected on a high return rate storefront",
+          "url": "https://outdoorvoices.com/",
+          "observed_at": null
+        },
+        {
+          "signal_type": "helpdesk_platform",
+          "category": "stack",
+          "weight": 3.0,
+          "recency_multiplier": 1.0,
+          "confidence": 0.85,
+          "points": 2.55,
+          "summary": "Runs Gorgias as the customer service desk",
+          "url": "https://outdoorvoices.com/pages/help-center-returns-exchanges",
+          "observed_at": null
+        }
+      ],
+      "rationale": [
+        "No returns platform detected on a high return rate storefront [no_returns_platform, 3.6 pts]. In a high return rate vertical, no detected returns platform usually means returns run on email and manual store credit. Greenfield, longer sales cycle, but a very concrete pain to open with.",
+        "Runs Gorgias as the customer service desk [helpdesk_platform, 2.5 pts]. A dedicated helpdesk means CX volume is already big enough to tool for, and it names the team that owns the ticket deflection metric.",
+        "ICP fit: apparel returns propensity 1.00 times ownership factor 0.90. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: reported to have been taken over by a brand holding group.",
+        "Thin evidence, only 2 signals captured. Treat the score as low confidence.",
+        "1 signals came from a single word brand name search and may include unrelated coverage. Verify before quoting them in outreach."
+      ]
+    },
+    {
+      "account": "Caraway",
+      "intent_score": 0.0,
+      "fit_score": 80.0,
+      "priority_score": 0.0,
+      "tier": "C",
+      "signal_count": 0,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 0,
+          "capped": 0,
+          "cap": 30.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [],
+      "rationale": [
+        "No signals were captured from any permitted source in this run.",
+        "ICP fit: home returns propensity 0.80 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
+        "Thin evidence, only 0 signals captured. Treat the score as low confidence.",
+        "Sources that could not be read this run: gdelt_news, returns_policy, tech_stack. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Graza",
+      "intent_score": 0.0,
+      "fit_score": 25.0,
+      "priority_score": 0.0,
+      "tier": "C",
+      "signal_count": 0,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 0,
+          "capped": 0,
+          "cap": 30.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [],
+      "rationale": [
+        "No signals were captured from any permitted source in this run.",
+        "ICP fit: food_beverage returns propensity 0.25 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
+        "Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.",
+        "Thin evidence, only 0 signals captured. Treat the score as low confidence.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Momofuku Goods",
+      "intent_score": 0.0,
+      "fit_score": 25.0,
+      "priority_score": 0.0,
+      "tier": "C",
+      "signal_count": 0,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 0,
+          "capped": 0,
+          "cap": 30.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [],
+      "rationale": [
+        "No signals were captured from any permitted source in this run.",
+        "ICP fit: food_beverage returns propensity 0.25 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
+        "Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.",
+        "Thin evidence, only 0 signals captured. Treat the score as low confidence.",
+        "Sources that could not be read this run: gdelt_news, returns_policy, tech_stack. Coverage is incomplete."
+      ]
+    },
+    {
+      "account": "Poppi",
+      "intent_score": 0.0,
+      "fit_score": 25.0,
+      "priority_score": 0.0,
+      "tier": "C",
+      "signal_count": 0,
+      "categories": [
+        {
+          "category": "stack",
+          "label": "Post purchase technology stack",
+          "raw": 0,
+          "capped": 0,
+          "cap": 30.0
+        },
+        {
+          "category": "hiring",
+          "label": "Hiring signals",
+          "raw": 0,
+          "capped": 0,
+          "cap": 22.0
+        },
+        {
+          "category": "growth",
+          "label": "Growth and expansion triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 16.0
+        },
+        {
+          "category": "leadership",
+          "label": "Leadership change triggers",
+          "raw": 0,
+          "capped": 0,
+          "cap": 14.0
+        },
+        {
+          "category": "voice",
+          "label": "Public customer complaints",
+          "raw": 0,
+          "capped": 0,
+          "cap": 10.0
+        },
+        {
+          "category": "policy",
+          "label": "Returns policy posture",
+          "raw": 0,
+          "capped": 0,
+          "cap": 8.0
+        }
+      ],
+      "contributions": [],
+      "rationale": [
+        "No signals were captured from any permitted source in this run.",
+        "ICP fit: food_beverage returns propensity 0.25 times ownership factor 1.00. Fit scales the priority score but never the intent score."
+      ],
+      "caveats": [
+        "Ownership input is an analyst assumption and needs a check: acquisition by a large beverage group was reported, needs a check.",
+        "Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.",
+        "Thin evidence, only 0 signals captured. Treat the score as low confidence.",
+        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+      ]
+    }
+  ]
+}
