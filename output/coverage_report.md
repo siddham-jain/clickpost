@@ -1,13 +1,13 @@
 # Capture coverage
 
-Generated 2026-08-03 10:09 UTC across 25 accounts.
+Generated 2026-08-03 10:24 UTC across 25 accounts.
 
 ## What each source managed
 
 | Source | ok | empty | not_found | blocked | error | skipped |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | brand_newsroom | 1 | 2 | 22 | 0 | 0 | 0 |
-| gdelt_news | 0 | 6 | 0 | 16 | 3 | 0 |
+| gdelt_news | 0 | 14 | 0 | 11 | 0 | 0 |
 | job_boards | 10 | 0 | 15 | 0 | 0 | 0 |
 | returns_policy | 11 | 8 | 4 | 2 | 0 | 0 |
 | tech_stack | 23 | 0 | 0 | 2 | 0 | 0 |
@@ -27,7 +27,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **empty** policy page read, 0 policy signals
 * `job_boards` **not_found** no public job board found on the careers page
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 429 http_429
+* `gdelt_news` **empty** no articles in the window
 
 ### Blueland
 
@@ -43,7 +43,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **ok** policy page read, 2 policy signals
 * `job_boards` **ok** greenhouse board, 6 open roles, 0 signals
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 429 http_429
+* `gdelt_news` **empty** no articles in the window
 
 ### Caraway
 
@@ -51,7 +51,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **blocked** storefront not readable: home page returned 403 http_403
 * `job_boards` **not_found** no public job board found on the careers page
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 0 host_circuit_open
+* `gdelt_news` **blocked** news api returned 429 http_429
 
 ### Chubbies
 
@@ -83,7 +83,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **ok** policy page read, 1 policy signals
 * `job_boards` **not_found** no public job board found on the careers page
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 0 host_circuit_open
+* `gdelt_news` **empty** no articles in the window
 
 ### Kosas
 
@@ -91,7 +91,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **ok** policy page read, 2 policy signals
 * `job_boards` **not_found** no public job board found on the careers page
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 429 http_429
+* `gdelt_news` **empty** no articles in the window
 
 ### Liquid Death
 
@@ -99,7 +99,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **empty** policy page read, 0 policy signals
 * `job_boards` **ok** greenhouse board, 1 open roles, 0 signals
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 429 http_429
+* `gdelt_news` **empty** no articles in the window
 
 ### Magic Spoon
 
@@ -115,7 +115,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **ok** policy page read, 2 policy signals
 * `job_boards` **ok** greenhouse board, 4 open roles, 0 signals
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **error** news api returned 0 ConnectionError
+* `gdelt_news` **blocked** news api returned 429 http_429
 
 ### Momofuku Goods
 
@@ -123,7 +123,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **blocked** storefront not readable: home page was too small to read
 * `job_boards` **not_found** no public job board found on the careers page
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 0 host_circuit_open
+* `gdelt_news` **empty** no articles in the window
 
 ### Native Deodorant
 
@@ -131,7 +131,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **empty** policy page read, 0 policy signals
 * `job_boards` **not_found** no public job board found on the careers page
 * `brand_newsroom` **ok** 12 entries in feed, 4 signals
-* `gdelt_news` **error** news api returned 0 ConnectionError
+* `gdelt_news` **empty** no articles in the window
 
 ### Olipop
 
@@ -139,7 +139,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **empty** policy page read, 0 policy signals
 * `job_boards` **ok** greenhouse board, 10 open roles, 1 signals
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 429 http_429
+* `gdelt_news` **empty** no articles in the window
 
 ### Our Place
 
@@ -147,7 +147,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **ok** policy page read, 2 policy signals
 * `job_boards` **not_found** no public job board found on the careers page
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 0 host_circuit_open
+* `gdelt_news` **blocked** news api returned 429 http_429
 
 ### Outdoor Voices
 
@@ -171,7 +171,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **not_found** storefront linked no readable returns policy page
 * `job_boards` **not_found** no public job board found on the careers page
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 429 ReadTimeout
+* `gdelt_news` **blocked** news api returned 429 http_429
 
 ### Ridge Wallet
 
@@ -179,7 +179,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **empty** policy page read, 0 policy signals
 * `job_boards` **ok** greenhouse board, 22 open roles, 1 signals
 * `brand_newsroom` **empty** 4 entries in feed, 0 signals
-* `gdelt_news` **error** news api returned 0 ConnectionError
+* `gdelt_news` **blocked** news api returned 429 http_429
 
 ### Rothys
 
@@ -211,7 +211,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **ok** policy page read, 2 policy signals
 * `job_boards` **not_found** no public job board found on the careers page
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 0 host_circuit_open
+* `gdelt_news` **blocked** news api returned 429 http_429
 
 ### Vuori
 

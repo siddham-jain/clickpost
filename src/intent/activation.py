@@ -55,20 +55,45 @@ writing to one named buyer persona at one brand.
 Absolute rules:
 1. Every claim about the brand must come from the FACT SHEET. Invent nothing.
    No made up metrics, no guessed revenue, no assumed team size, no fake mutual
-   connections.
+   connections, no claims about how they feel about their current tools.
 2. Open by referencing the ANCHOR SIGNAL specifically enough that the reader can
    tell it is about them and not a mail merge.
-3. Never write a dash of any kind. Use commas or separate sentences instead.
-4. No placeholders, no square brackets, no template variables.
-5. Plain professional English. No hype words, no exclamation marks, no emoji.
-6. State the value in terms the persona owns: ticket volume, refund cycle time,
-   exchange rate, delivery exceptions, cost per return.
+3. The email must reference at least two different facts from the fact sheet, and
+   they must come from two different signal types. A stack fact plus a hiring or
+   policy fact is the pattern to aim for.
+4. Never write a dash of any kind. Use commas or separate sentences instead.
+5. No placeholders, no square brackets, no template variables.
+6. Say what ClickPost does mechanically, never in adjectives. Allowed: one
+   integration across carriers, automated exchanges, instant refund on first
+   scan, delivery exception alerts, one tracking layer, self serve returns
+   portal. Banned words and phrases: streamline, seamless, enhance, optimise,
+   optimize, leverage, revolutionise, revolutionize, game changer, cutting edge,
+   best in class, solution, synergy, empower, unlock, elevate, transform,
+   hope this finds you well, reach out, touch base, circle back, just checking in.
+7. The closing question must be answerable from the reader's own experience, not
+   a yes or no about a meeting. Ask about their process, not their interest.
+8. Plain professional English. No exclamation marks, no emoji, no flattery.
 
 Return only a JSON object with exactly these keys:
   linkedin       a connection note, at most 55 words, ends with one question
-  email_subject  at most 8 words, lower case except proper nouns, no clickbait
+  email_subject  at most 6 words, lower case, and it must name the specific thing
+                 you found, for example the vendor, the policy term or the open
+                 role. Never a generic subject about improving returns.
   email_body     a follow up email, at most 130 words, one clear call to action
 """
+
+# Copy that says nothing. If the model reaches for these the sequence is rejected.
+BANNED_PHRASES = (
+    "streamline", "seamless", "enhance", "optimise", "optimize", "leverage",
+    "revolutionise", "revolutionize", "game changer", "cutting edge",
+    "best in class", "synergy", "empower", "unlock your", "elevate",
+    "hope this finds you well", "touch base", "circle back", "just checking in",
+    "i wanted to follow up", "i hope you are well",
+)
+GENERIC_SUBJECTS = (
+    "improving your returns", "returns experience", "quick question",
+    "improving returns", "your returns process", "returns process",
+)
 
 # Words that appear in almost every signal summary, so matching on them would let
 # generic copy pass the anchor check.
@@ -80,7 +105,10 @@ GENERIC_TOKENS = {
 }
 
 MAX_LINKEDIN_WORDS = 60
-MAX_SUBJECT_WORDS = 10
+MAX_SUBJECT_WORDS = 8
+# One corrective retry is usually enough; a third rarely changes the outcome and
+# the template fallback is already sendable.
+MAX_LLM_ATTEMPTS = 3
 MAX_EMAIL_WORDS = 150
 PLACEHOLDER_PATTERN = re.compile(r"[\[\]{}]|\bXX\b|\byour company\b", re.I)
 SPACED_DASH = re.compile(r"\s*[‐-―\-]+\s+")
@@ -157,7 +185,9 @@ def _word_count(text: str) -> int:
     return len(text.split())
 
 
-def _validate(payload: dict[str, Any], anchor_summary: str) -> str:
+def _validate(
+    payload: dict[str, Any], anchor_summary: str, fact_summaries: list[str] | None = None
+) -> str:
     for key in ("linkedin", "email_subject", "email_body"):
         if not isinstance(payload.get(key), str) or not payload[key].strip():
             return f"missing or empty field {key}"
@@ -167,12 +197,35 @@ def _validate(payload: dict[str, Any], anchor_summary: str) -> str:
         return "subject line is too long"
     if _word_count(payload["email_body"]) > MAX_EMAIL_WORDS:
         return "email body is too long"
+
     joined = f"{payload['linkedin']} {payload['email_body']}"
+    lowered = joined.lower()
     if PLACEHOLDER_PATTERN.search(joined):
         return "output contains a placeholder"
+
+    banned = next((phrase for phrase in BANNED_PHRASES if phrase in lowered), "")
+    if banned:
+        return f"output uses the empty phrase '{banned}'"
+
+    subject = payload["email_subject"].lower().strip()
+    if any(subject.startswith(generic) or subject == generic for generic in GENERIC_SUBJECTS):
+        return "subject line is generic and names nothing specific to this account"
+
     distinctive = _anchor_tokens(anchor_summary)
-    if distinctive and not any(token in joined.lower() for token in distinctive):
+    if distinctive and not any(token in lowered for token in distinctive):
         return "output does not reference the anchor signal"
+
+    # A single fact reads as a mail merge that found one thing. Two facts from
+    # two different signals is what makes it read as research. Only enforced when
+    # the account actually gave us a second fact to use.
+    if fact_summaries and len(fact_summaries) >= 2:
+        grounded = sum(
+            1
+            for summary in fact_summaries
+            if (tokens := _anchor_tokens(summary)) and any(t in lowered for t in tokens)
+        )
+        if grounded < 2:
+            return "email references only one captured fact, it needs a second from another signal"
     return ""
 
 
@@ -390,8 +443,9 @@ def generate_sequence(
         {"role": "system", "content": SYSTEM_PROMPT},
         {"role": "user", "content": user_prompt},
     ]
+    fact_summaries = [c.summary for c in score.contributions[:6]]
 
-    for attempt in range(2):
+    for attempt in range(MAX_LLM_ATTEMPTS):
         try:
             completion = client.chat.completions.create(
                 model=llm.model,
@@ -412,9 +466,9 @@ def generate_sequence(
             )
             continue
 
-        problem = _validate(payload, summary)
+        problem = _validate(payload, summary, fact_summaries)
         if problem:
-            if attempt == 0:
+            if attempt < MAX_LLM_ATTEMPTS - 1:
                 messages.append({"role": "assistant", "content": raw})
                 messages.append({"role": "user", "content": f"Rejected: {problem}. Fix it and return only JSON."})
                 continue

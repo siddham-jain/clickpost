@@ -165,12 +165,25 @@ The LLM is used where it is genuinely better than a template: writing. It is not
 used to decide who to contact or why.
 
 Generation is deliberately constrained. The model receives a fact sheet built
-only from signals this pipeline captured, is told which signal is the anchor, and
-is told it may not introduce any other fact. Output is then validated for length,
-for whether it actually references the anchor, and for leftover placeholders. A
-failure gets one corrective retry, then falls back to a deterministic template.
-That means the pipeline always produces a sendable sequence, with or without an
-API key.
+only from signals this pipeline captured, including the quoted evidence snippet
+for each one, is told which signal is the anchor, and is told it may not
+introduce any other fact.
+
+Output is then validated before it is accepted:
+
+* length limits on the note, the subject and the body
+* it must reference the anchor signal, matched on the distinctive tokens of that
+  signal rather than on filler words
+* it must reference a second captured fact from a different signal type, because
+  one fact reads as a mail merge that found one thing and two reads as research
+* no leftover placeholders or bracketed variables
+* no generic subject lines, and no empty verbs. Streamline, seamless, enhance,
+  leverage, best in class and a dozen others are rejected outright, and the
+  prompt gives the model concrete mechanics to use instead
+
+A rejection is fed back to the model with the reason, up to three attempts, then
+the deterministic template runs. The pipeline always produces a sendable
+sequence, with or without an API key.
 
 Persona routing is rule based: a stack or policy anchor routes to the Head of
 Customer Experience, an operations hiring anchor routes to VP Operations, an
@@ -222,6 +235,26 @@ personal care under a large consumer goods parent. Without the fit multiplier a
 rep would have spent their week on it. Olipop, Liquid Death, Magic Spoon and
 Feastables show the same pattern more mildly. This is the mechanism working
 exactly as intended and it is the part of the model I would defend hardest.
+
+### The generated outbound
+
+The five sequences in `output/outbound/` were written by `openai/gpt-4o-mini`
+through OpenRouter, from the fact sheets above. All five passed validation.
+
+The True Classic email is the clearest illustration of why the evidence snippet
+is passed to the model rather than just the signal label. The captured policy
+evidence reads "Returns include a $5 restocking fee, and typically process in 5
+to 7 business days", so the model was able to write "your returns policy includes
+a $5 restocking fee" and be exactly right. That specific a claim is normally
+where an outbound generator invents a number. Here it could not, because the
+number was in the fact sheet and nothing else was.
+
+The first version of the prompt produced grounded but bland copy, subjects like
+"improving your returns experience" and value claims like "enhance customer
+satisfaction". The banned phrase list, the specific subject rule and the two fact
+rule were added in response, and the difference in the output is large. That
+iteration is the reason the validator exists as code rather than as prompt
+instructions alone.
 
 ### Where the run fell short
 

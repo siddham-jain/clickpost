@@ -5,6 +5,7 @@ from __future__ import annotations
 import pytest
 
 from intent.activation import (
+    MAX_LLM_ATTEMPTS,
     _parse_json,
     _strip_dashes,
     _validate,
@@ -45,7 +46,7 @@ def test_persona_follows_the_strongest_signal(taxonomy: Taxonomy) -> None:
 def test_validator_rejects_copy_that_ignores_the_anchor() -> None:
     payload = {
         "linkedin": "Hi, I help brands improve their post purchase experience. Worth a chat?",
-        "email_subject": "quick question",
+        "email_subject": "post purchase at testco",
         "email_body": "We work with fast growing brands on delivery and returns.",
     }
     assert "anchor" in _validate(payload, "Runs Loop Returns for returns")
@@ -132,10 +133,10 @@ def test_ungrounded_llm_output_is_retried_then_falls_back(taxonomy: Taxonomy) ->
     capture = build_capture()
     score = score_account(capture, taxonomy)
     generic = '{"linkedin": "Hi there, we help brands ship better. Chat?", "email_subject": "hello", "email_body": "We help D2C brands."}'
-    client = FakeClient([generic, generic])
+    client = FakeClient([generic, generic, generic])
     sequence = generate_sequence(score, capture, LLMSettings(model="test/model"), client)
     assert sequence.generator == "template"
-    assert len(client.completions.calls) == 2
+    assert len(client.completions.calls) == MAX_LLM_ATTEMPTS
 
 
 def test_the_model_only_sees_captured_evidence(taxonomy: Taxonomy) -> None:

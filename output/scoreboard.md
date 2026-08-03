@@ -1,6 +1,6 @@
 # Scored account list
 
-Generated 2026-08-03 10:09 UTC. Priority equals intent scaled by ICP fit. Every point traces to one row of evidence.
+Generated 2026-08-03 10:24 UTC. Priority equals intent scaled by ICP fit. Every point traces to one row of evidence.
 
 | Rank | Account | Tier | Priority | Intent | Fit | Signals | Strongest signal |
 | ---: | :--- | :---: | ---: | ---: | ---: | ---: | :--- |
@@ -101,9 +101,8 @@ Category totals: Post purchase technology stack 30.0 of 30, Returns policy postu
 
 Caveats:
 * Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.
-* Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=not_found, returns_policy=ok, tech_stack=ok
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=not_found, returns_policy=ok, tech_stack=ok
 
 ### 4. Ridge Wallet (A, priority 29.7)
 
@@ -126,7 +125,7 @@ Caveats:
 * Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.
 * Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 
-Source coverage: brand_newsroom=empty, gdelt_news=error, job_boards=ok, returns_policy=empty, tech_stack=ok
+Source coverage: brand_newsroom=empty, gdelt_news=blocked, job_boards=ok, returns_policy=empty, tech_stack=ok
 
 ### 5. Tushy (A, priority 28.2)
 
@@ -219,9 +218,8 @@ Category totals: Post purchase technology stack 30.0 of 30, Growth and expansion
 Caveats:
 * Ownership input is an analyst assumption and needs a check: acquired by a large consumer goods group, vendor choices likely centralised.
 * Parent company ownership usually means vendor decisions are centralised, so the named contact may not own the budget.
-* Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 
-Source coverage: brand_newsroom=ok, gdelt_news=error, job_boards=not_found, returns_policy=empty, tech_stack=ok
+Source coverage: brand_newsroom=ok, gdelt_news=empty, job_boards=not_found, returns_policy=empty, tech_stack=ok
 
 ### 9. Brooklinen (B, priority 21.3)
 
@@ -240,9 +238,8 @@ Category totals: Post purchase technology stack 16.2 of 30, Returns policy postu
 
 Caveats:
 * Ownership input is an analyst assumption and needs a check: venture backed, ownership not verified in this run.
-* Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=ok, returns_policy=ok, tech_stack=ok
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=ok, returns_policy=ok, tech_stack=ok
 
 ### 10. Solo Stove (B, priority 20.3)
 
@@ -305,10 +302,9 @@ Category totals: Returns policy posture 8.0 of 8, Post purchase technology stack
 
 Caveats:
 * Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.
-* Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 * 1 signals came from a single word brand name search and may include unrelated coverage. Verify before quoting them in outreach.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=not_found, returns_policy=ok, tech_stack=ok
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=not_found, returns_policy=ok, tech_stack=ok
 
 ### 13. Olipop (C, priority 13.2)
 
@@ -328,9 +324,8 @@ Category totals: Post purchase technology stack 18.8 of 30, Hiring signals 5.2 o
 Caveats:
 * Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.
 * Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.
-* Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=ok, returns_policy=empty, tech_stack=ok
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=ok, returns_policy=empty, tech_stack=ok
 
 ### 14. Chubbies (C, priority 12.3)
 
@@ -367,9 +362,8 @@ Category totals: Post purchase technology stack 11.1 of 30, Growth and expansion
 
 Caveats:
 * Ownership input is an analyst assumption and needs a check: founder led, likely at the small end of the GMV band.
-* Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=not_found, returns_policy=empty, tech_stack=ok
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=not_found, returns_policy=empty, tech_stack=ok
 
 ### 16. Liquid Death (C, priority 11.8)
 
@@ -388,9 +382,8 @@ Caveats:
 * Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.
 * Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.
 * Thin evidence, only 2 signals captured. Treat the score as low confidence.
-* Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=ok, returns_policy=empty, tech_stack=ok
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=ok, returns_policy=empty, tech_stack=ok
 
 ### 17. Blueland (C, priority 10.2)
 
@@ -472,7 +465,7 @@ Caveats:
 * Thin evidence, only 2 signals captured. Treat the score as low confidence.
 * Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=error, job_boards=ok, returns_policy=ok, tech_stack=ok
+Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=ok, returns_policy=ok, tech_stack=ok
 
 ### 21. Outdoor Voices (C, priority 5.8)
 
@@ -534,9 +527,9 @@ Caveats:
 * Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.
 * Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.
 * Thin evidence, only 0 signals captured. Treat the score as low confidence.
-* Sources that could not be read this run: gdelt_news, returns_policy, tech_stack. Coverage is incomplete.
+* Sources that could not be read this run: returns_policy, tech_stack. Coverage is incomplete.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=not_found, returns_policy=blocked, tech_stack=blocked
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=not_found, returns_policy=blocked, tech_stack=blocked
 
 ### 25. Poppi (C, priority 0.0)
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-08-03T10:09:19.685314+00:00",
+  "generated_at": "2026-08-03T10:24:28.213706+00:00",
   "accounts": [
     {
       "account": "True Classic",
@@ -408,8 +408,7 @@
         "ICP fit: beauty returns propensity 0.65 times ownership factor 1.00. Fit scales the priority score but never the intent score."
       ],
       "caveats": [
-        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
-        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+        "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source."
       ]
     },
     {
@@ -1016,8 +1015,7 @@
       ],
       "caveats": [
         "Ownership input is an analyst assumption and needs a check: acquired by a large consumer goods group, vendor choices likely centralised.",
-        "Parent company ownership usually means vendor decisions are centralised, so the named contact may not own the budget.",
-        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+        "Parent company ownership usually means vendor decisions are centralised, so the named contact may not own the budget."
       ]
     },
     {
@@ -1113,8 +1111,7 @@
         "ICP fit: home returns propensity 0.80 times ownership factor 1.00. Fit scales the priority score but never the intent score."
       ],
       "caveats": [
-        "Ownership input is an analyst assumption and needs a check: venture backed, ownership not verified in this run.",
-        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+        "Ownership input is an analyst assumption and needs a check: venture backed, ownership not verified in this run."
       ]
     },
     {
@@ -1427,7 +1424,6 @@
       ],
       "caveats": [
         "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
-        "Sources that could not be read this run: gdelt_news. Coverage is incomplete.",
         "1 signals came from a single word brand name search and may include unrelated coverage. Verify before quoting them in outreach."
       ]
     },
@@ -1525,8 +1521,7 @@
       ],
       "caveats": [
         "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
-        "Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.",
-        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+        "Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead."
       ]
     },
     {
@@ -1696,8 +1691,7 @@
         "ICP fit: personal_care returns propensity 0.55 times ownership factor 1.00. Fit scales the priority score but never the intent score."
       ],
       "caveats": [
-        "Ownership input is an analyst assumption and needs a check: founder led, likely at the small end of the GMV band.",
-        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+        "Ownership input is an analyst assumption and needs a check: founder led, likely at the small end of the GMV band."
       ]
     },
     {
@@ -1783,8 +1777,7 @@
       "caveats": [
         "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
         "Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.",
-        "Thin evidence, only 2 signals captured. Treat the score as low confidence.",
-        "Sources that could not be read this run: gdelt_news. Coverage is incomplete."
+        "Thin evidence, only 2 signals captured. Treat the score as low confidence."
       ]
     },
     {
@@ -2414,7 +2407,7 @@
         "Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.",
         "Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.",
         "Thin evidence, only 0 signals captured. Treat the score as low confidence.",
-        "Sources that could not be read this run: gdelt_news, returns_policy, tech_stack. Coverage is incomplete."
+        "Sources that could not be read this run: returns_policy, tech_stack. Coverage is incomplete."
       ]
     },
     {
