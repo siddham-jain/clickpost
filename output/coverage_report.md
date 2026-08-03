@@ -1,13 +1,13 @@
 # Capture coverage
 
-Generated 2026-08-03 10:24 UTC across 25 accounts.
+Generated 2026-08-03 10:47 UTC across 25 accounts.
 
 ## What each source managed
 
 | Source | ok | empty | not_found | blocked | error | skipped |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | brand_newsroom | 1 | 2 | 22 | 0 | 0 | 0 |
-| gdelt_news | 0 | 14 | 0 | 11 | 0 | 0 |
+| gdelt_news | 0 | 21 | 0 | 4 | 0 | 0 |
 | job_boards | 10 | 0 | 15 | 0 | 0 | 0 |
 | returns_policy | 11 | 8 | 4 | 2 | 0 | 0 |
 | tech_stack | 23 | 0 | 0 | 2 | 0 | 0 |
@@ -35,7 +35,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **ok** policy page read, 2 policy signals
 * `job_boards` **ok** lever board, 4 open roles, 0 signals
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 429 http_429
+* `gdelt_news` **empty** no articles in the window
 
 ### Brooklinen
 
@@ -51,7 +51,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **blocked** storefront not readable: home page returned 403 http_403
 * `job_boards` **not_found** no public job board found on the careers page
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 429 http_429
+* `gdelt_news` **empty** no articles in the window
 
 ### Chubbies
 
@@ -67,7 +67,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **not_found** storefront linked no readable returns policy page
 * `job_boards` **ok** greenhouse board, 16 open roles, 2 signals
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 429 http_429
+* `gdelt_news` **empty** no articles in the window
 
 ### Graza
 
@@ -75,7 +75,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **empty** policy page read, 0 policy signals
 * `job_boards` **not_found** no public job board found on the careers page
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 429 http_429
+* `gdelt_news` **empty** no articles in the window
 
 ### Jones Road Beauty
 
@@ -115,7 +115,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **ok** policy page read, 2 policy signals
 * `job_boards` **ok** greenhouse board, 4 open roles, 0 signals
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 429 http_429
+* `gdelt_news` **empty** no articles in the window
 
 ### Momofuku Goods
 
@@ -163,7 +163,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **ok** policy page read, 2 policy signals
 * `job_boards` **not_found** no public job board found on the careers page
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 0 host_circuit_open
+* `gdelt_news` **empty** no articles in the window
 
 ### Poppi
 
@@ -211,7 +211,7 @@ These stay in the taxonomy because they are real buying signals. They are not in
 * `returns_policy` **ok** policy page read, 2 policy signals
 * `job_boards` **not_found** no public job board found on the careers page
 * `brand_newsroom` **not_found** no readable blog or press feed advertised by the storefront
-* `gdelt_news` **blocked** news api returned 429 http_429
+* `gdelt_news` **empty** no articles in the window
 
 ### Vuori
 

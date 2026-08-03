@@ -1,6 +1,6 @@
 # Scored account list
 
-Generated 2026-08-03 10:24 UTC. Priority equals intent scaled by ICP fit. Every point traces to one row of evidence.
+Generated 2026-08-03 10:47 UTC. Priority equals intent scaled by ICP fit. Every point traces to one row of evidence.
 
 | Rank | Account | Tier | Priority | Intent | Fit | Signals | Strongest signal |
 | ---: | :--- | :---: | ---: | ---: | ---: | ---: | :--- |
@@ -146,9 +146,8 @@ Category totals: Post purchase technology stack 18.8 of 30, Returns policy postu
 
 Caveats:
 * Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.
-* Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=not_found, returns_policy=ok, tech_stack=ok
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=not_found, returns_policy=ok, tech_stack=ok
 
 ### 6. Parade Underwear (B, priority 23.8)
 
@@ -169,10 +168,9 @@ Category totals: Post purchase technology stack 12.1 of 30, Returns policy postu
 
 Caveats:
 * Ownership input is an analyst assumption and needs a check: reported acquisition by an apparel manufacturing group.
-* Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 * 1 signals came from a single word brand name search and may include unrelated coverage. Verify before quoting them in outreach.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=not_found, returns_policy=ok, tech_stack=ok
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=not_found, returns_policy=ok, tech_stack=ok
 
 ### 7. Our Place (B, priority 23.5)
 
@@ -402,10 +400,9 @@ Category totals: Returns policy posture 8.0 of 8, Post purchase technology stack
 
 Caveats:
 * Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.
-* Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 * 1 signals came from a single word brand name search and may include unrelated coverage. Verify before quoting them in outreach.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=ok, returns_policy=ok, tech_stack=ok
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=ok, returns_policy=ok, tech_stack=ok
 
 ### 18. Magic Spoon (C, priority 8.9)
 
@@ -443,9 +440,8 @@ Category totals: Hiring signals 9.1 of 22, Post purchase technology stack 2.5 of
 Caveats:
 * Ownership input is an analyst assumption and needs a check: creator owned, heavily retail distributed.
 * Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.
-* Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=ok, returns_policy=not_found, tech_stack=ok
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=ok, returns_policy=not_found, tech_stack=ok
 
 ### 20. Manscaped (C, priority 5.8)
 
@@ -463,9 +459,8 @@ Category totals: Returns policy posture 8.0 of 8
 Caveats:
 * Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.
 * Thin evidence, only 2 signals captured. Treat the score as low confidence.
-* Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=ok, returns_policy=ok, tech_stack=ok
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=ok, returns_policy=ok, tech_stack=ok
 
 ### 21. Outdoor Voices (C, priority 5.8)
 
@@ -497,9 +492,9 @@ Category totals: nothing scored
 Caveats:
 * Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.
 * Thin evidence, only 0 signals captured. Treat the score as low confidence.
-* Sources that could not be read this run: gdelt_news, returns_policy, tech_stack. Coverage is incomplete.
+* Sources that could not be read this run: returns_policy, tech_stack. Coverage is incomplete.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=not_found, returns_policy=blocked, tech_stack=blocked
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=not_found, returns_policy=blocked, tech_stack=blocked
 
 ### 23. Graza (C, priority 0.0)
 
@@ -512,9 +507,8 @@ Caveats:
 * Ownership input is an analyst assumption and needs a check: ownership not verified from a primary source.
 * Low return rate vertical. The returns wedge is weak here even when intent looks high, so lead with tracking and delivery exceptions instead.
 * Thin evidence, only 0 signals captured. Treat the score as low confidence.
-* Sources that could not be read this run: gdelt_news. Coverage is incomplete.
 
-Source coverage: brand_newsroom=not_found, gdelt_news=blocked, job_boards=not_found, returns_policy=empty, tech_stack=ok
+Source coverage: brand_newsroom=not_found, gdelt_news=empty, job_boards=not_found, returns_policy=empty, tech_stack=ok
 
 ### 24. Momofuku Goods (C, priority 0.0)
 

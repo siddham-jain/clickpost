@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-08-03T10:28:43.479895+00:00",
+  "generated_at": "2026-08-03T10:47:09.580068+00:00",
   "sequences": [
     {
       "account": "True Classic",
@@ -7,10 +7,10 @@
       "anchor_signal": "competitor_returns_platform",
       "anchor_evidence": "Storefront markup references 'happyreturns'.",
       "anchor_url": "https://trueclassic.com/",
-      "linkedin_message": "I noticed True Classic uses Happy Returns for your returns process. With two separate post purchase vendors, are you finding it effective to manage returns and tracking across different tools?",
-      "email_subject": "returns platform with happy returns",
-      "email_body": "True Classic currently uses Happy Returns and Redo for returns, which means your post purchase process involves multiple vendors. Additionally, your returns policy includes a $5 restocking fee. How does your team currently manage the complexities of handling returns across these platforms?",
-      "generator": "llm:openai/gpt-4o-mini"
+      "linkedin_message": "Hi, I saw that True Classic runs Happy Returns for returns, and that the Associate Director, Customer Experience seat is open. That combination is usually where exchanges and international returns start costing more than they should. ClickPost puts tracking, delivery exceptions and automated exchanges in one place, so refunds close faster and where is my order tickets drop. Worth a short conversation about what your returns cycle looks like today?",
+      "email_subject": "happy returns at true classic",
+      "email_body": "Hi,\n\nI saw that True Classic runs Happy Returns for returns, and that the Associate Director, Customer Experience seat is open. That combination is usually where exchanges and international returns start costing more than they should.\n\nClickPost puts tracking, delivery exceptions and automated exchanges in one place, so refunds close faster and where is my order tickets drop.\n\nWould 20 minutes next week be useful? I can walk through what this looks like for a brand shipping like True Classic.\n\nThanks",
+      "generator": "template"
     },
     {
       "account": "Rothys",
@@ -18,10 +18,10 @@
       "anchor_signal": "competitor_returns_platform",
       "anchor_evidence": "Storefront markup references 'loop-returns'.",
       "anchor_url": "https://rothys.com/",
-      "linkedin_message": "I noticed Rothys uses Loop Returns for your returns process. With two separate vendors in your post purchase stack, how do you manage tracking and returns?",
-      "email_subject": "two separate returns platforms",
-      "email_body": "I see Rothys uses both Loop Returns and Happy Returns for your returns process. This creates a split in your post purchase experience. Additionally, your returns policy indicates that some items are final sale. How does this impact your customer experience strategy? I would like to understand your current process.",
-      "generator": "llm:openai/gpt-4o-mini"
+      "linkedin_message": "Hi, I saw that Rothys runs Loop Returns for returns, and that the returns policy still has final sale language. That combination is usually where exchanges and international returns start costing more than they should. ClickPost puts tracking, delivery exceptions and automated exchanges in one place, so refunds close faster and where is my order tickets drop. Worth a short conversation about what your returns cycle looks like today?",
+      "email_subject": "loop returns at rothys",
+      "email_body": "Hi,\n\nI saw that Rothys runs Loop Returns for returns, and that the returns policy still has final sale language. That combination is usually where exchanges and international returns start costing more than they should.\n\nClickPost puts tracking, delivery exceptions and automated exchanges in one place, so refunds close faster and where is my order tickets drop.\n\nWould 20 minutes next week be useful? I can walk through what this looks like for a brand shipping like Rothys.\n\nThanks",
+      "generator": "template"
     },
     {
       "account": "Jones Road Beauty",
@@ -29,10 +29,10 @@
       "anchor_signal": "competitor_returns_platform",
       "anchor_evidence": "Storefront markup references 'loop-returns'.",
       "anchor_url": "https://jonesroadbeauty.com/",
-      "linkedin_message": "I noticed that Jones Road Beauty uses Loop Returns for your returns process. With two separate vendors in your post purchase stack, how do you manage the integration between them?",
-      "email_subject": "restocking fee in returns policy",
-      "email_body": "I see that Jones Road Beauty has a restocking fee in your returns policy. With Loop Returns for returns and Wonderment for tracking, managing these processes can be complex. ClickPost offers one integration across carriers and a self serve returns portal. How do you currently handle returns and tracking for your customers?",
-      "generator": "llm:openai/gpt-4o-mini"
+      "linkedin_message": "Hi, I saw that Jones Road Beauty runs Loop Returns for returns, and that the returns policy still has restocking fee language. That combination is usually where exchanges and international returns start costing more than they should. ClickPost puts tracking, delivery exceptions and automated exchanges in one place, so refunds close faster and where is my order tickets drop. Worth a short conversation about what your returns cycle looks like today?",
+      "email_subject": "loop returns at jones road beauty",
+      "email_body": "Hi,\n\nI saw that Jones Road Beauty runs Loop Returns for returns, and that the returns policy still has restocking fee language. That combination is usually where exchanges and international returns start costing more than they should.\n\nClickPost puts tracking, delivery exceptions and automated exchanges in one place, so refunds close faster and where is my order tickets drop.\n\nWould 20 minutes next week be useful? I can walk through what this looks like for a brand shipping like Jones Road Beauty.\n\nThanks",
+      "generator": "template"
     },
     {
       "account": "Ridge Wallet",
@@ -40,10 +40,10 @@
       "anchor_signal": "competitor_returns_platform",
       "anchor_evidence": "Storefront markup references 'returnscenter'.",
       "anchor_url": "https://ridge.com/pages/returns-exchanges",
-      "linkedin_message": "Hi, I noticed Ridge Wallet uses AfterShip Returns for returns. With two separate post purchase vendors, I wonder how you manage the integration between your returns and tracking processes.",
-      "email_subject": "aftership returns for returns",
-      "email_body": "I see Ridge Wallet runs AfterShip Returns for returns and Wonderment for tracking. Managing two separate tools can complicate your post purchase experience. ClickPost provides one integration across carriers, a self serve returns portal, and instant refunds on first scan. How do you currently handle your returns and tracking processes?",
-      "generator": "llm:openai/gpt-4o-mini"
+      "linkedin_message": "Hi, I saw that Ridge Wallet runs AfterShip Returns for returns, and that you are hiring a Transportation Coordinator, New Hampshire. That combination is usually where exchanges and international returns start costing more than they should. ClickPost puts tracking, delivery exceptions and automated exchanges in one place, so refunds close faster and where is my order tickets drop. Worth a short conversation about what your returns cycle looks like today?",
+      "email_subject": "aftership returns at ridge wallet",
+      "email_body": "Hi,\n\nI saw that Ridge Wallet runs AfterShip Returns for returns, and that you are hiring a Transportation Coordinator, New Hampshire. That combination is usually where exchanges and international returns start costing more than they should.\n\nClickPost puts tracking, delivery exceptions and automated exchanges in one place, so refunds close faster and where is my order tickets drop.\n\nWould 20 minutes next week be useful? I can walk through what this looks like for a brand shipping like Ridge Wallet.\n\nThanks",
+      "generator": "template"
     },
     {
       "account": "Tushy",
@@ -51,10 +51,10 @@
       "anchor_signal": "competitor_returns_platform",
       "anchor_evidence": "Storefront markup references 'loopreturns'.",
       "anchor_url": "https://hellotushy.com/",
-      "linkedin_message": "I noticed Tushy uses Loop Returns for your returns process. With a returns policy offering store credit only, I wonder how that impacts customer satisfaction. What has been your experience with this setup?",
-      "email_subject": "loop returns platform in use",
-      "email_body": "I see Tushy uses Loop Returns for your returns process. With a policy stating store credit only, this could create friction for some customers. ClickPost provides one tracking layer and a self serve returns portal, which may help improve the experience. How does your team currently handle return requests?",
-      "generator": "llm:openai/gpt-4o-mini"
+      "linkedin_message": "Hi, I saw that Tushy runs Loop Returns for returns, and that the returns policy still has store credit only language. That combination is usually where exchanges and international returns start costing more than they should. ClickPost puts tracking, delivery exceptions and automated exchanges in one place, so refunds close faster and where is my order tickets drop. Worth a short conversation about what your returns cycle looks like today?",
+      "email_subject": "loop returns at tushy",
+      "email_body": "Hi,\n\nI saw that Tushy runs Loop Returns for returns, and that the returns policy still has store credit only language. That combination is usually where exchanges and international returns start costing more than they should.\n\nClickPost puts tracking, delivery exceptions and automated exchanges in one place, so refunds close faster and where is my order tickets drop.\n\nWould 20 minutes next week be useful? I can walk through what this looks like for a brand shipping like Tushy.\n\nThanks",
+      "generator": "template"
     }
   ]
 }
