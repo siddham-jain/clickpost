@@ -221,23 +221,60 @@ def _detail(summary: str, prefix: str = "") -> str:
     return summary
 
 
+def _supporting_signal(score: AccountScore):
+    """The best evidence from a different category than the anchor.
+
+    Without this every account with a competitor platform gets the same two
+    sentences. Reaching into a second category is what makes the copy read as
+    written about this brand rather than about this signal type.
+    """
+    if len(score.contributions) < 2:
+        return None
+    anchor_category = score.contributions[0].category
+    for contribution in score.contributions[1:]:
+        if contribution.category != anchor_category:
+            return contribution
+    return score.contributions[1]
+
+
+def _bridge(contribution) -> str:
+    """Turn the supporting signal into a clause that follows the hook."""
+    if contribution is None:
+        return ""
+    summary = contribution.summary
+    detail = _detail(summary)
+    clauses = {
+        "policy_friction": f", and that the returns policy still has {detail} language",
+        "policy_generous_returns": f", and that you offer {detail} on returns",
+        "role_cx_leadership": f", and that the {_detail(summary, 'Open role: ').split(' (')[0]} seat is open",
+        "role_returns_reverse_logistics": f", and that you are hiring a {_detail(summary, 'Open role: ').split(' (')[0]}",
+        "role_supply_chain_ops": f", and that you are hiring a {_detail(summary, 'Open role: ').split(' (')[0]}",
+        "cross_border_selling": ", and that you are shipping outside the United States",
+        "helpdesk_platform": f", with {detail.replace('Runs ', '').replace(' as the customer service desk', '')} carrying the ticket load",
+        "tracking_vendor": f", with {detail.replace('Runs ', '').replace(' for tracking or delivery protection', '')} on tracking",
+        "ops_hiring_volume": f", and that {summary[0].lower()}{summary[1:]}",
+    }
+    return clauses.get(contribution.signal_type, "")
+
+
 def _template_sequence(
     score: AccountScore, capture: AccountCapture, persona: str
 ) -> OutboundSequence:
     """Deterministic fallback. Still specific, because it quotes the anchor."""
     signal_type, summary, evidence, url = _anchor(score, capture)
     brand = capture.account.name
-    second = score.contributions[1].summary if len(score.contributions) > 1 else ""
+    second = _supporting_signal(score)
 
     vendor = _detail(summary, "Runs ").replace(" for returns", "").replace(
         " for tracking or delivery protection", ""
     )
     role = _detail(summary, "Open role: ").split(" (")[0]
 
+    bridge = _bridge(second)
     hooks = {
         "competitor_returns_platform": (
-            f"I saw that {brand} runs {vendor} for returns. The teams we speak to usually hit the "
-            "same wall there on exchanges and international returns."
+            f"I saw that {brand} runs {vendor} for returns{bridge}. That combination is usually "
+            "where exchanges and international returns start costing more than they should."
         ),
         "tracking_vendor": (
             f"I saw that {brand} runs {vendor} on the tracking side. Delivery exceptions are "
@@ -282,20 +319,40 @@ def _template_sequence(
         "growing faster than the process behind it.",
     )
 
+    # What the persona actually owns, so the value line is not the same for a CX
+    # lead and a VP of Operations.
+    value = {
+        "Head of Customer Experience": (
+            "ClickPost puts tracking, delivery exceptions and automated exchanges in one place, so "
+            "refunds close faster and where is my order tickets drop."
+        ),
+        "VP Operations": (
+            "ClickPost handles multi carrier tracking and delivery exception workflows, so the ops "
+            "team stops chasing carriers manually and returns move without a person in the loop."
+        ),
+        "CTO": (
+            "ClickPost is one integration across carriers, tracking and returns, so the team stops "
+            "maintaining per carrier logic and the post purchase flows stay out of the roadmap."
+        ),
+        "Founder": (
+            "ClickPost runs tracking, delivery exceptions and automated exchanges as one layer, so "
+            "post purchase stops scaling headcount with order volume."
+        ),
+    }.get(persona, "")
+
     linkedin = (
-        f"Hi, {hook} ClickPost runs carrier tracking, delivery exceptions and automated exchanges "
-        "for D2C brands at your stage. Worth a short conversation about what your returns cycle "
-        "looks like today?"
+        f"Hi, {hook} {value} Worth a short conversation about what your returns cycle looks like "
+        "today?"
     )
     email_body = (
         f"Hi,\n\n{hook}\n\n"
-        + (f"I also noticed this: {second}.\n\n" if second else "")
-        + "ClickPost gives post purchase teams one place for carrier tracking, delivery exception "
-        "handling and automated exchanges, so refunds close faster and where is my order tickets "
-        "drop.\n\n"
+        f"{value}\n\n"
         "Would 20 minutes next week be useful? I can walk through what this looks like for a brand "
         f"shipping like {brand}.\n\nThanks"
     )
+
+    subject_detail = vendor if signal_type.startswith(("competitor", "policy", "tracking")) else role
+    subject = f"{subject_detail.lower()} at {brand.lower()}" if subject_detail else f"returns at {brand.lower()}"
 
     return OutboundSequence(
         account=brand,
@@ -304,7 +361,7 @@ def _template_sequence(
         anchor_evidence=evidence or summary,
         anchor_url=url,
         linkedin_message=_strip_dashes(linkedin),
-        email_subject=f"returns and tracking at {brand.lower()}",
+        email_subject=_strip_dashes(subject),
         email_body=_strip_dashes(email_body),
         generator="template",
     )

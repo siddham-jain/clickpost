@@ -8,19 +8,17 @@
 
 ## 1. LinkedIn message
 
-Hi, I saw that Tushy runs Loop Returns for returns. The teams we speak to usually hit the same wall there on exchanges and international returns. ClickPost runs carrier tracking, delivery exceptions and automated exchanges for D2C brands at your stage. Worth a short conversation about what your returns cycle looks like today?
+Hi, I saw that Tushy runs Loop Returns for returns, and that the returns policy still has store credit only language. That combination is usually where exchanges and international returns start costing more than they should. ClickPost puts tracking, delivery exceptions and automated exchanges in one place, so refunds close faster and where is my order tickets drop. Worth a short conversation about what your returns cycle looks like today?
 
 ## 2. Follow up email
 
-**Subject:** returns and tracking at tushy
+**Subject:** loop returns at tushy
 
 Hi,
 
-I saw that Tushy runs Loop Returns for returns. The teams we speak to usually hit the same wall there on exchanges and international returns.
+I saw that Tushy runs Loop Returns for returns, and that the returns policy still has store credit only language. That combination is usually where exchanges and international returns start costing more than they should.
 
-I also noticed this: Returns policy states 'store credit only'.
-
-ClickPost gives post purchase teams one place for carrier tracking, delivery exception handling and automated exchanges, so refunds close faster and where is my order tickets drop.
+ClickPost puts tracking, delivery exceptions and automated exchanges in one place, so refunds close faster and where is my order tickets drop.
 
 Would 20 minutes next week be useful? I can walk through what this looks like for a brand shipping like Tushy.
 
