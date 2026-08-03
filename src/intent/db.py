@@ -202,10 +202,6 @@ class Database:
         row = self.conn.execute(query).fetchone()
         return int(row["id"]) if row else None
 
-    def run_started_at(self, run_id: int) -> str:
-        row = self.conn.execute("SELECT started_at FROM runs WHERE id = ?", (run_id,)).fetchone()
-        return row["started_at"] if row else ""
-
     # Accounts -----------------------------------------------------------
 
     def upsert_accounts(self, accounts: Iterable[Account]) -> None:
@@ -345,27 +341,6 @@ class Database:
                 ],
             )
 
-    def load_scores(self, run_id: int) -> list[dict[str, Any]]:
-        rows = self.conn.execute(
-            "SELECT * FROM scores WHERE run_id = ? ORDER BY priority_score DESC", (run_id,)
-        ).fetchall()
-        out = []
-        for row in rows:
-            out.append(
-                {
-                    "account": row["account"],
-                    "intent_score": row["intent_score"],
-                    "fit_score": row["fit_score"],
-                    "priority_score": row["priority_score"],
-                    "tier": row["tier"],
-                    "signal_count": row["signal_count"],
-                    "categories": json.loads(row["categories"]),
-                    "contributions": json.loads(row["contributions"]),
-                    "rationale": json.loads(row["rationale"]),
-                    "caveats": json.loads(row["caveats"]),
-                }
-            )
-        return out
 
     # Outbound -----------------------------------------------------------
 
@@ -393,19 +368,3 @@ class Database:
                 ],
             )
 
-    def load_outbound(self, run_id: int) -> list[OutboundSequence]:
-        rows = self.conn.execute("SELECT * FROM outbound WHERE run_id = ?", (run_id,)).fetchall()
-        return [
-            OutboundSequence(
-                account=r["account"],
-                persona=r["persona"],
-                anchor_signal=r["anchor_signal"],
-                anchor_evidence=r["anchor_evidence"] or "",
-                anchor_url=r["anchor_url"] or "",
-                linkedin_message=r["linkedin"],
-                email_subject=r["email_subject"],
-                email_body=r["email_body"],
-                generator=r["generator"],
-            )
-            for r in rows
-        ]

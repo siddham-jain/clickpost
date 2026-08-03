@@ -37,7 +37,6 @@ class Response:
     url: str
     status: int
     text: str
-    from_cache: bool = False
     error: str = ""
 
     @property
@@ -160,7 +159,6 @@ class Fetcher:
                 url=cached["url"],
                 status=cached["status"],
                 text=cached["text"],
-                from_cache=True,
                 error=cached["error"],
             )
 

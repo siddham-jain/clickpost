@@ -1,6 +1,6 @@
 # Capture coverage
 
-Generated 2026-08-03 08:49 UTC across 25 accounts.
+Generated 2026-08-03 10:09 UTC across 25 accounts.
 
 ## What each source managed
 

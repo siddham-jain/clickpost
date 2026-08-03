@@ -3,16 +3,12 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field, asdict
-from datetime import date, datetime, timezone
+from datetime import datetime, timezone
 from typing import Any
 
 
 def utc_now() -> datetime:
     return datetime.now(timezone.utc)
-
-
-def today() -> date:
-    return utc_now().date()
 
 
 @dataclass
@@ -56,13 +52,6 @@ class Signal:
     observed_at: str | None = None
     confidence: float = 1.0
 
-    def to_dict(self) -> dict[str, Any]:
-        return asdict(self)
-
-    @classmethod
-    def from_dict(cls, raw: dict[str, Any]) -> "Signal":
-        return cls(**raw)
-
 
 @dataclass
 class SourceStatus:
@@ -73,30 +62,12 @@ class SourceStatus:
     detail: str = ""
     url: str = ""
 
-    def to_dict(self) -> dict[str, Any]:
-        return asdict(self)
-
 
 @dataclass
 class AccountCapture:
     account: Account
     signals: list[Signal] = field(default_factory=list)
     coverage: list[SourceStatus] = field(default_factory=list)
-
-    def to_dict(self) -> dict[str, Any]:
-        return {
-            "account": asdict(self.account),
-            "signals": [s.to_dict() for s in self.signals],
-            "coverage": [c.to_dict() for c in self.coverage],
-        }
-
-    @classmethod
-    def from_dict(cls, raw: dict[str, Any]) -> "AccountCapture":
-        return cls(
-            account=Account.from_dict(raw["account"]),
-            signals=[Signal.from_dict(s) for s in raw.get("signals", [])],
-            coverage=[SourceStatus(**c) for c in raw.get("coverage", [])],
-        )
 
 
 @dataclass

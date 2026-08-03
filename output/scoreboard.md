@@ -1,6 +1,6 @@
 # Scored account list
 
-Generated 2026-08-03 10:05 UTC. Priority equals intent scaled by ICP fit. Every point traces to one row of evidence.
+Generated 2026-08-03 10:09 UTC. Priority equals intent scaled by ICP fit. Every point traces to one row of evidence.
 
 | Rank | Account | Tier | Priority | Intent | Fit | Signals | Strongest signal |
 | ---: | :--- | :---: | ---: | ---: | ---: | ---: | :--- |
